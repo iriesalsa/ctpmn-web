@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000" role="img" aria-label="Escudo Oficial del Colegio Técnico Profesional de Mercedes Norte - Heredia 2012">
+  <defs>
+    <linearGradient id="ctpmnShieldBg" x1="0" y1="0.16" x2="0" y2="0.84" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#dfe3e8"/>
+      <stop offset="32%" stop-color="#f3f5f8"/>
+      <stop offset="56%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="ctpmnCrownBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2f4f7"/>
+      <stop offset="100%" stop-color="#e3e7ec"/>
+    </linearGradient>
+    <linearGradient id="ctpmnGoldHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fed253"/>
+      <stop offset="100%" stop-color="#f7b924"/>
+    </linearGradient>
+    <linearGradient id="ctpmnLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a2e61d"/>
+      <stop offset="55%" stop-color="#69b80d"/>
+      <stop offset="100%" stop-color="#428208"/>
+    </linearGradient>
+    <radialGradient id="ctpmnBerry" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ffd13b"/>
+      <stop offset="60%" stop-color="#ff9900"/>
+      <stop offset="100%" stop-color="#d96e00"/>
+    </radialGradient>
+    <linearGradient id="ctpmnStem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#eceff3"/>
+      <stop offset="55%" stop-color="#d3d8df"/>
+      <stop offset="100%" stop-color="#aeb6c2"/>
+    </linearGradient>
+    <linearGradient id="ctpmnRibbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfc4ca"/>
+      <stop offset="45%" stop-color="#e2e5e9"/>
+      <stop offset="100%" stop-color="#aab0b8"/>
+    </linearGradient>
+    <linearGradient id="ctpmnScreen" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="60%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="ctpmnBookEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbd7b9"/>
+      <stop offset="100%" stop-color="#e49b6b"/>
+    </linearGradient>
+
+    <clipPath id="ctpmnInnerClip">
+      <path d="M180 185 Q375 110 570 185 C538 258 532 325 562 402 C595 488 608 575 566 662 C528 738 446 792 375 824 C304 792 222 738 184 662 C142 575 155 488 188 402 C218 325 212 258 180 185 Z"/>
+    </clipPath>
+
+    <path id="ctpmnCrownTextPath" d="M148 156 Q375 36 602 156"/>
+    <path id="ctpmnMercedesTextPath" d="M214 234 Q375 162 536 234"/>
+    <path id="ctpmnHerediaTextPath" d="M214 671 Q375 711 536 671"/>
+  </defs>
+
+  <!-- 1. RAMAS DE CAFÉ CRUZADAS (IZQUIERDA DETRÁS, DERECHA DELANTE) -->
+  <g id="ramas-cafe" stroke="#0f172a" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tallo izquierdo y prolongación inferior hacia derecha -->
+    <path d="M126 144 Q142 292 140 442 Q132 588 190 710 Q258 818 418 936 L392 954 Q238 836 172 722 Q112 595 122 442 Q124 292 126 144 Z" fill="url(#ctpmnStem)" stroke-width="4.2"/>
+    <!-- Tallo derecho (cruza sobre el izquierdo abajo) -->
+    <path d="M624 144 Q608 292 610 442 Q618 588 560 710 Q492 818 332 936 L358 954 Q512 836 578 722 Q638 595 628 442 Q626 292 624 144 Z" fill="url(#ctpmnStem)" stroke-width="4.2"/>
+
+    <!-- Hojas izquierdas -->
+    <g fill="url(#ctpmnLeaf)" stroke-width="3">
+      <path d="M127 178 C108 158 108 134 123 116 C137 136 138 158 127 178 Z"/>
+      <path d="M132 214 C104 202 90 176 94 148 C118 164 134 188 132 214 Z"/>
+      <path d="M138 232 C156 210 166 184 164 156 C145 174 134 202 138 232 Z"/>
+      <path d="M136 274 C104 264 84 242 82 216 C110 226 130 248 136 274 Z"/>
+      <path d="M142 298 C164 282 178 258 180 232 C158 246 144 270 142 298 Z"/>
+      <path d="M138 354 C106 346 84 322 82 294 C112 304 132 328 138 354 Z"/>
+      <path d="M142 378 C166 364 182 342 184 316 C160 330 144 352 142 378 Z"/>
+      <path d="M132 442 C96 438 72 414 66 384 C102 392 124 416 132 442 Z"/>
+      <path d="M138 468 C162 456 176 434 176 408 C154 422 140 444 138 468 Z"/>
+      <path d="M126 530 C88 532 58 510 50 480 C88 484 116 504 126 530 Z"/>
+      <path d="M136 556 C162 542 174 518 172 492 C150 508 138 530 136 556 Z"/>
+      <path d="M138 614 C102 622 72 604 60 574 C98 574 126 592 138 614 Z"/>
+      <path d="M152 638 C176 622 188 596 184 568 C162 586 152 610 152 638 Z"/>
+      <path d="M170 692 C134 706 104 692 88 666 C126 660 154 672 170 692 Z"/>
+      <path d="M188 712 C210 694 218 668 210 644 C190 662 184 686 188 712 Z"/>
+      <path d="M216 756 C182 778 150 772 130 748 C168 734 198 740 216 756 Z"/>
+      <path d="M236 774 C258 756 266 732 256 710 C236 728 232 752 236 774 Z"/>
+      <path d="M276 814 C248 844 212 848 188 830 C224 806 254 804 276 814 Z"/>
+      <path d="M298 832 C318 812 324 786 314 766 C294 786 292 810 298 832 Z"/>
+    </g>
+
+    <!-- Hojas derechas (espejo) -->
+    <g fill="url(#ctpmnLeaf)" stroke-width="3">
+      <path d="M623 178 C642 158 642 134 627 116 C613 136 612 158 623 178 Z"/>
+      <path d="M618 214 C646 202 660 176 656 148 C632 164 616 188 618 214 Z"/>
+      <path d="M612 232 C594 210 584 184 586 156 C605 174 616 202 612 232 Z"/>
+      <path d="M614 274 C646 264 666 242 668 216 C640 226 620 248 614 274 Z"/>
+      <path d="M608 298 C586 282 572 258 570 232 C592 246 606 270 608 298 Z"/>
+      <path d="M612 354 C644 346 666 322 668 294 C638 304 618 328 612 354 Z"/>
+      <path d="M608 378 C584 364 568 342 566 316 C590 330 606 352 608 378 Z"/>
+      <path d="M618 442 C654 438 678 414 684 384 C648 392 626 416 618 442 Z"/>
+      <path d="M612 468 C588 456 574 434 574 408 C596 422 610 444 612 468 Z"/>
+      <path d="M624 530 C662 532 692 510 700 480 C662 484 634 504 624 530 Z"/>
+      <path d="M614 556 C588 542 576 518 578 492 C600 508 612 530 614 556 Z"/>
+      <path d="M612 614 C648 622 678 604 690 574 C652 574 624 592 612 614 Z"/>
+      <path d="M598 638 C574 622 562 596 566 568 C588 586 598 610 598 638 Z"/>
+      <path d="M580 692 C616 706 646 692 662 666 C624 660 596 672 580 692 Z"/>
+      <path d="M562 712 C540 694 532 668 540 644 C560 662 566 686 562 712 Z"/>
+      <path d="M534 756 C568 778 600 772 620 748 C582 734 552 740 534 756 Z"/>
+      <path d="M514 774 C492 756 484 732 494 710 C514 728 518 752 514 774 Z"/>
+      <path d="M474 814 C502 844 538 848 562 830 C526 806 496 804 474 814 Z"/>
+      <path d="M452 832 C432 812 426 786 436 766 C456 786 458 810 452 832 Z"/>
+    </g>
+
+    <!-- Racimos de frutos dorados de café (izquierda y derecha) -->
+    <g fill="url(#ctpmnBerry)" stroke-width="2.6">
+      <!-- Izquierda -->
+      <circle cx="140" cy="240" r="9"/><circle cx="155" cy="250" r="8"/><circle cx="144" cy="264" r="9"/>
+      <circle cx="122" cy="306" r="9"/><circle cx="107" cy="322" r="9"/><circle cx="124" cy="336" r="8"/>
+      <circle cx="146" cy="404" r="9"/><circle cx="162" cy="416" r="8"/><circle cx="148" cy="430" r="9"/><circle cx="132" cy="418" r="8"/>
+      <circle cx="110" cy="488" r="9"/><circle cx="96" cy="502" r="8"/><circle cx="114" cy="516" r="9"/>
+      <circle cx="148" cy="582" r="9"/><circle cx="164" cy="596" r="8"/><circle cx="144" cy="606" r="8"/>
+      <circle cx="136" cy="654" r="9"/><circle cx="120" cy="668" r="9"/><circle cx="142" cy="674" r="8"/>
+      <circle cx="188" cy="726" r="9"/><circle cx="174" cy="740" r="9"/><circle cx="196" cy="744" r="8"/>
+      <circle cx="256" cy="788" r="9"/><circle cx="242" cy="804" r="9"/><circle cx="268" cy="804" r="8"/>
+      <circle cx="322" cy="842" r="9"/><circle cx="308" cy="856" r="8"/>
+      <!-- Derecha -->
+      <circle cx="610" cy="240" r="9"/><circle cx="595" cy="250" r="8"/><circle cx="606" cy="264" r="9"/>
+      <circle cx="628" cy="306" r="9"/><circle cx="643" cy="322" r="9"/><circle cx="626" cy="336" r="8"/>
+      <circle cx="604" cy="404" r="9"/><circle cx="588" cy="416" r="8"/><circle cx="602" cy="430" r="9"/><circle cx="618" cy="418" r="8"/>
+      <circle cx="640" cy="488" r="9"/><circle cx="654" cy="502" r="8"/><circle cx="636" cy="516" r="9"/>
+      <circle cx="602" cy="582" r="9"/><circle cx="586" cy="596" r="8"/><circle cx="606" cy="606" r="8"/>
+      <circle cx="614" cy="654" r="9"/><circle cx="630" cy="668" r="9"/><circle cx="608" cy="674" r="8"/>
+      <circle cx="562" cy="726" r="9"/><circle cx="576" cy="740" r="9"/><circle cx="554" cy="744" r="8"/>
+      <circle cx="494" cy="788" r="9"/><circle cx="508" cy="804" r="9"/><circle cx="482" cy="804" r="8"/>
+      <circle cx="428" cy="842" r="9"/><circle cx="442" cy="856" r="8"/>
+    </g>
+  </g>
+
+  <!-- 2. CORONA ALMENADA SUPERIOR -->
+  <g id="corona-almenada">
+    <path d="M168 172 L134 128 L164 106 L176 120 L196 106 L186 90 L224 72 L234 88 L256 78 L248 60 L290 48 L296 66 L320 60 L316 40 L358 34 L360 54 L390 54 L392 34 L434 40 L430 60 L454 66 L460 48 L502 60 L494 78 L516 88 L526 72 L564 90 L554 106 L574 120 L586 106 L616 128 L582 172 Q375 88 168 172 Z" fill="url(#ctpmnCrownBg)" stroke="#0f172a" stroke-width="4.8" stroke-linejoin="round"/>
+    <text font-family="Inter, Arial, Helvetica, sans-serif" font-weight="700" font-size="20.5" letter-spacing="0.3" fill="#0f172a">
+      <textPath href="#ctpmnCrownTextPath" startOffset="50%" text-anchor="middle">COLEGIO TECNICO PROFESIONAL</textPath>
+    </text>
+  </g>
+
+  <!-- 3. CUERPO HERÁLDICO DEL ESCUDO (DOBLE BORDE BLANCO Y NEGRO) -->
+  <g id="cuerpo-escudo">
+    <path d="M168 178 Q375 96 582 178 C548 256 544 326 574 404 C608 492 622 582 578 672 C538 750 452 806 375 842 C298 806 212 750 172 672 C128 582 142 492 176 404 C206 326 202 256 168 178 Z" fill="#ffffff" stroke="#0f172a" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M180 185 Q375 110 570 185 C538 258 532 325 562 402 C595 488 608 575 566 662 C528 738 446 792 375 824 C304 792 222 738 184 662 C142 575 155 488 188 402 C218 325 212 258 180 185 Z" fill="url(#ctpmnShieldBg)"/>
+  </g>
+
+  <!-- 4. SOL RADIANDO Y 15 RAYOS DORADOS DENTRO DEL ESCUDO -->
+  <g id="sol-y-rayos" clip-path="url(#ctpmnInnerClip)">
+    <g stroke="#f6bf26" stroke-width="3.2" stroke-linecap="round">
+      <line x1="375" y1="538" x2="375" y2="338"/>
+      <line x1="375" y1="538" x2="342" y2="342"/>
+      <line x1="375" y1="538" x2="408" y2="342"/>
+      <line x1="375" y1="538" x2="306" y2="352"/>
+      <line x1="375" y1="538" x2="444" y2="352"/>
+      <line x1="375" y1="538" x2="270" y2="368"/>
+      <line x1="375" y1="538" x2="480" y2="368"/>
+      <line x1="375" y1="538" x2="236" y2="392"/>
+      <line x1="375" y1="538" x2="514" y2="392"/>
+      <line x1="375" y1="538" x2="206" y2="424"/>
+      <line x1="375" y1="538" x2="544" y2="424"/>
+      <line x1="375" y1="538" x2="180" y2="464"/>
+      <line x1="375" y1="538" x2="570" y2="464"/>
+      <line x1="375" y1="538" x2="162" y2="514"/>
+      <line x1="375" y1="538" x2="588" y2="514"/>
+    </g>
+    <path d="M150 582 Q375 516 600 582 L600 840 L150 840 Z" fill="url(#ctpmnGoldHill)"/>
+  </g>
+
+  <path d="M180 185 Q375 110 570 185 C538 258 532 325 562 402 C595 488 608 575 566 662 C528 738 446 792 375 824 C304 792 222 738 184 662 C142 575 155 488 188 402 C218 325 212 258 180 185 Z" fill="none" stroke="#0f172a" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- 5. TEXTO CURVO OFICIAL MERCEDES NORTE -->
+  <g id="titulo-mercedes">
+    <text font-family="Inter, Arial, Helvetica, sans-serif" font-weight="700" font-size="30" letter-spacing="1.1" fill="#0f172a">
+      <textPath href="#ctpmnMercedesTextPath" startOffset="50%" text-anchor="middle">MERCEDES NORTE</textPath>
+    </text>
+  </g>
+
+  <!-- 6. LIBRO ABIERTO + COMPUTADORA + LLAVE HERÁLDICA -->
+  <g id="libro-abierto" stroke="#0f172a" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M242 496 L220 622 Q298 604 375 628 Q452 604 530 622 L508 496 Q442 478 375 504 Q308 478 242 496 Z" fill="#0f172a" stroke-width="3"/>
+    <path d="M226 616 Q298 594 375 622 Q452 594 524 616 L516 594 Q446 574 375 604 Q304 574 234 594 Z" fill="url(#ctpmnBookEdge)" stroke-width="2.4"/>
+    <path d="M250 488 Q312 468 375 498 L375 606 Q304 574 232 598 Z" fill="#ffffff" stroke-width="2.8"/>
+    <path d="M500 488 Q438 468 375 498 L375 606 Q446 574 518 598 Z" fill="#ffffff" stroke-width="2.8"/>
+
+    <!-- Computadora (Página Izquierda) -->
+    <g id="computadora">
+      <rect x="278" y="502" width="54" height="40" rx="3" fill="#e2e8f0" stroke-width="2.4"/>
+      <rect x="282" y="506" width="46" height="30" rx="1.5" fill="url(#ctpmnScreen)" stroke-width="1.8"/>
+      <path d="M300 542 L310 542 L312 550 L298 550 Z" fill="#94a3b8" stroke-width="1.8"/>
+      <rect x="291" y="550" width="28" height="4" rx="1.5" fill="#cbd5e1" stroke-width="1.8"/>
+      <polygon points="274,562 328,562 332,576 270,576" fill="#e2e8f0" stroke-width="2"/>
+      <line x1="276" y1="567" x2="326" y2="567" stroke-width="1.3"/>
+      <line x1="274" y1="571" x2="328" y2="571" stroke-width="1.3"/>
+      <ellipse cx="344" cy="569" rx="6" ry="8" fill="#7dd3fc" stroke-width="1.8"/>
+      <line x1="344" y1="561" x2="344" y2="567" stroke-width="1.4"/>
+      <path d="M344 561 Q342 555 335 556" fill="none" stroke-width="1.3"/>
+    </g>
+
+    <!-- Llave antigua ornamentada (Página Derecha) -->
+    <g id="llave" transform="translate(432,542) rotate(-14)">
+      <path d="M2 -42 L20 -42 L20 -35 L10 -35 L10 -31 L18 -31 L18 -24 L2 -24 Z" fill="#cbd5e1" stroke-width="2.2"/>
+      <rect x="-3" y="-44" width="6" height="62" rx="2" fill="#e2e8f0" stroke-width="2.2"/>
+      <rect x="-7" y="-22" width="14" height="5" rx="2" fill="#94a3b8" stroke-width="1.8"/>
+      <rect x="-7" y="13" width="14" height="5" rx="2" fill="#94a3b8" stroke-width="1.8"/>
+      <ellipse cx="0" cy="30" rx="15" ry="11" fill="#e2e8f0" stroke-width="2.4"/>
+      <ellipse cx="0" cy="30" rx="8.5" ry="5.5" fill="#ffffff" stroke-width="1.8"/>
+    </g>
+  </g>
+
+  <!-- 7. CINTA INFERIOR DOBLADA HEREDIA 2012 (CONTENIDA DENTRO DEL ESCUDO) -->
+  <g id="cinta-heredia" stroke="#0f172a" stroke-linejoin="round">
+    <path d="M242 638 L194 624 L210 650 L198 674 L250 688 Z" fill="#9ca3af" stroke-width="3.2"/>
+    <path d="M508 638 L556 624 L540 650 L552 674 L500 688 Z" fill="#9ca3af" stroke-width="3.2"/>
+    <polygon points="242,638 250,688 222,676" fill="#525860" stroke-width="2.6"/>
+    <polygon points="508,638 500,688 528,676" fill="#525860" stroke-width="2.6"/>
+    <path d="M222 634 Q375 674 528 634 L520 682 Q375 720 230 682 Z" fill="url(#ctpmnRibbon)" stroke-width="3.5"/>
+    <text font-family="Inter, Arial, Helvetica, sans-serif" font-weight="700" font-size="28.5" letter-spacing="1.2" fill="#0f172a">
+      <textPath href="#ctpmnHerediaTextPath" startOffset="50%" text-anchor="middle">HEREDIA 2012</textPath>
+    </text>
+  </g>
+</svg>
