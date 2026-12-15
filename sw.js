@@ -1,12 +1,16 @@
-const CACHE_NAME = "ctpmn-pwa-v1";
+const CACHE_NAME = "ctpmn-pwa-v2";
 const CORE_ASSETS = [
   "/",
   "/index.html",
   "/ctpmn.js",
   "/manifest.webmanifest",
+  "/pwa-ctpmn-192.png",
+  "/pwa-ctpmn-512.png",
+  "/og-ctpmn-oficial.png",
   "/buho-original.svg",
   "/img/escudo-oficial-original.png",
   "/img/logoCTPMN.png",
+  "/img/logoCTPMN-dark.png",
   "/img/LogoMep.png",
   "/img/LOGO_COOPERATIVA.png"
 ];
