@@ -1,0 +1,18 @@
+{
+  "name": "Colegio Técnico Profesional Mercedes Norte",
+  "short_name": "CTP Mercedes Norte",
+  "description": "Portal institucional oficial del Colegio Técnico Profesional Mercedes Norte (Heredia, Costa Rica · MEP · Circuito 02).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0D13",
+  "theme_color": "#7D0F35",
+  "lang": "es-CR",
+  "icons": [
+    {
+      "src": "/img/escudo-oficial-original.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
