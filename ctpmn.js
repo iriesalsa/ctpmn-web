@@ -108,7 +108,8 @@
       formTitle: "✉️ Formulario de Consulta",
       formSub: "Envía tus consultas sobre admisión, especialidades, sección nocturna o trámites directamente al correo oficial MEP.",
       lblName: "Nombre completo", lblEmail: "Correo electrónico", lblSubject: "Asunto", lblMsg: "Mensaje",
-      btnSend: "Enviar consulta al correo oficial MEP"
+      btnSend: "Enviar consulta al correo oficial MEP",
+      footerCredits: "Acerca de este portal: Diseño y desarrollo institucional realizado por el docente Lic. Max Salazar Sánchez (BDS <devs>)."
     },
     en: {
       dre: "Regional Directorate of Education Heredia · Circuit 02",
@@ -179,7 +180,8 @@
       formTitle: "✉️ Institutional Inquiry Form",
       formSub: "Submit questions regarding admissions, technical specialties, the evening program, or administrative procedures directly to our official MEP email.",
       lblName: "Full name", lblEmail: "Email address", lblSubject: "Subject", lblMsg: "Message",
-      btnSend: "Send inquiry to official MEP email"
+      btnSend: "Send inquiry to official MEP email",
+      footerCredits: "About this portal: Institutional web design and development by faculty member Lic. Max Salazar Sánchez (BDS <devs>)."
     },
     fr: {
       dre: "Direction Régionale d'Enseignement Heredia · Circuit 02",
@@ -250,7 +252,8 @@
       formTitle: "✉️ Formulaire de Renseignements",
       formSub: "Adressez vos demandes concernant les admissions, les spécialités, la section nocturne ou le secrétariat directement au courriel officiel du MEP.",
       lblName: "Nom complet", lblEmail: "Adresse électronique", lblSubject: "Objet", lblMsg: "Message",
-      btnSend: "Envoyer au courriel officiel du MEP"
+      btnSend: "Envoyer au courriel officiel du MEP",
+      footerCredits: "À propos de ce portail : Conception et développement institutionnels réalisés par l'enseignant Lic. Max Salazar Sánchez (BDS <devs>)."
     },
     pt: {
       dre: "Direção Regional de Ensino Heredia · Circuito 02",
@@ -321,7 +324,8 @@
       formTitle: "✉️ Formulário de Consulta",
       formSub: "Envie suas solicitações sobre matrículas, especialidades, seção noturna ou secretaria diretamente ao e-mail oficial do MEP.",
       lblName: "Nome completo", lblEmail: "Endereço de e-mail", lblSubject: "Assunto", lblMsg: "Mensagem",
-      btnSend: "Enviar consulta ao e-mail oficial do MEP"
+      btnSend: "Enviar consulta ao e-mail oficial do MEP",
+      footerCredits: "Sobre este portal: Design e desenvolvimento institucional realizados pelo docente Lic. Max Salazar Sánchez (BDS <devs>)."
     },
     de: {
       dre: "Regionale Bildungsdirektion Heredia · Bezirk 02",
@@ -364,7 +368,8 @@
       locEyebrow: "Direktkontakt & GPS", locTitle: "GPS-Standort, Google Maps & Kontaktformular",
       locSub: "400 Meter nördlich der katholischen Kirche von Mercedes Norte, Heredia, Costa Rica.",
       formTitle: "✉️ Kontaktformular", formSub: "Senden Sie Ihre Anfrage zu Einschreibung, Fachrichtungen oder Sekretariat direkt an die offizielle MEP-Adresse.",
-      lblName: "Vollständiger Name", lblEmail: "E-Mail-Adresse", lblSubject: "Betreff", lblMsg: "Nachricht", btnSend: "Anfrage an die offizielle MEP-Adresse senden"
+      lblName: "Vollständiger Name", lblEmail: "E-Mail-Adresse", lblSubject: "Betreff", lblMsg: "Nachricht", btnSend: "Anfrage an die offizielle MEP-Adresse senden",
+      footerCredits: "Über dieses Portal: Institutionelles Webdesign und Entwicklung durch den Dozenten Lic. Max Salazar Sánchez (BDS <devs>)."
     },
     it: {
       dre: "Direzione Regionale dell'Istruzione Heredia · Circuito 02",
@@ -407,7 +412,8 @@
       locEyebrow: "Contatto Diretto e GPS", locTitle: "Posizione GPS, Google Maps e Modulo di Contatto",
       locSub: "400 metri a nord della Chiesa Cattolica di Mercedes Norte, Heredia, Costa Rica.",
       formTitle: "✉️ Modulo di Richiesta", formSub: "Invia le tue domande su ammissioni, specializzazioni o segreteria direttamente all'indirizzo ufficiale MEP.",
-      lblName: "Nome completo", lblEmail: "Indirizzo e-mail", lblSubject: "Oggetto", lblMsg: "Messaggio", btnSend: "Invia richiesta all'e-mail ufficiale MEP"
+      lblName: "Nome completo", lblEmail: "Indirizzo e-mail", lblSubject: "Oggetto", lblMsg: "Messaggio", btnSend: "Invia richiesta all'e-mail ufficiale MEP",
+      footerCredits: "Informazioni sul portale: Progettazione e sviluppo istituzionale a cura del docente Lic. Max Salazar Sánchez (BDS <devs>)."
     },
     zh: {
       dre: "埃雷迪亚省区域教育司 · 第02学区 (MEP)",
@@ -450,7 +456,8 @@
       locEyebrow: "直接联系与导航", locTitle: "GPS定位、谷歌地图与在线咨询",
       locSub: "哥斯达黎加埃雷迪亚省梅塞德斯北天主教堂以北400米。",
       formTitle: "✉️ 学院咨询表单", formSub: "关于招生、专业设置、夜间部或教务办理的咨询，可直接发送至学院MEP官方邮箱。",
-      lblName: "姓名", lblEmail: "电子邮箱", lblSubject: "咨询主题", lblMsg: "留言内容", btnSend: "发送至MEP官方邮箱"
+      lblName: "姓名", lblEmail: "电子邮箱", lblSubject: "咨询主题", lblMsg: "留言内容", btnSend: "发送至MEP官方邮箱",
+      footerCredits: "关于本网站：由教师 Lic. Max Salazar Sánchez (BDS <devs>) 负责官方设计与开发。"
     },
     yue: {
       dre: "埃雷迪亞省區域教育司 · 第02學區 (MEP)",
@@ -493,7 +500,8 @@
       locEyebrow: "直接聯絡與導航", locTitle: "GPS位置、Google地圖與查詢表格",
       locSub: "哥斯達黎加埃雷迪亞省梅塞德斯北天主教堂以北400米。",
       formTitle: "✉️ 學院查詢表格", formSub: "有關入學、專業課程、夜校部或秘書處事務嘅查詢，可直接寄到MEP官方電郵。",
-      lblName: "姓名", lblEmail: "電郵地址", lblSubject: "查詢主題", lblMsg: "訊息內容", btnSend: "發送至MEP官方電郵"
+      lblName: "姓名", lblEmail: "電郵地址", lblSubject: "查詢主題", lblMsg: "訊息內容", btnSend: "發送至MEP官方電郵",
+      footerCredits: "關於本網站：由教師 Lic. Max Salazar Sánchez (BDS <devs>) 負責官方設計與開發。"
     }
   };
 
