@@ -243,10 +243,26 @@
     }
     .nav-links a {
       text-decoration: none; font-size: 13px; font-weight: 600; color: var(--muted);
-      padding: 7px 11px; border-radius: 6px; position: relative;
-      transition: color 0.15s ease, background 0.15s ease;
+      padding: 8px 12px; border-radius: 8px; position: relative;
+      transition: color 0.16s ease, background 0.16s ease;
     }
     .nav-links a:hover { color: var(--ink); background: var(--surface-alt); }
+    .nav-links a.tab-active {
+      color: #FFFFFF; background: var(--crimson); font-weight: 700;
+      box-shadow: 0 3px 12px rgba(125, 15, 53, 0.28);
+    }
+
+    /* Arquitectura Multi-Pestaña (Cero Scroll Infinito: cada sección es su propia vista dedicada) */
+    .tab-view { display: none; animation: ctpmnFadeIn 0.28s ease; }
+    .tab-view.active-view { display: block; }
+    @keyframes ctpmnFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .tab-pager {
+      margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--hairline);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
     .nav-utils {
       display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
     }
@@ -409,7 +425,7 @@
     .metric span { display: block; font-size: 12.2px; font-weight: 600; color: var(--muted); margin-top: 4px; }
 
     /* Secciones Generales */
-    section.sec { padding: 62px 0 8px; }
+    section.sec { padding: 38px 0 16px; min-height: 52vh; }
     .sec-head { margin-bottom: 28px; max-width: 780px; }
     .sec-head h2 { margin: 0 0 8px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; font-weight: 700; }
     .sec-head p { margin: 0; font-size: 15px; color: var(--muted); }
@@ -491,20 +507,53 @@
     .org-node strong { display: block; font-size: 13.6px; font-weight: 800; color: var(--ink); margin-bottom: 3px; }
     .org-node span { display: block; font-size: 11.8px; color: var(--muted); line-height: 1.4; }
 
-    /* Valores y Coopeconvivir */
+    /* Valores, Logros y Coopeconvivir */
     .valores-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 14px; }
     .valor-chip {
       background: var(--crimson-tint); color: var(--accent); border: 1px solid var(--crimson-line);
       padding: 6px 14px; border-radius: 999px; font-size: 12.6px; font-weight: 700;
     }
-    .coope-strip {
+    .award-card {
+      background: var(--surface); border: 1px solid var(--hairline); border-top: 3px solid var(--gold);
+      border-radius: 14px; padding: 24px; box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .award-card:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .award-card h3 { margin: 6px 0 9px; font-size: 22px; font-weight: 700; line-height: 1.2; }
+    .award-card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .award-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 11px; border-radius: 999px; font-size: 11px; font-weight: 800;
+      letter-spacing: 0.05em; text-transform: uppercase;
+      background: var(--crimson-tint); color: var(--accent); border: 1px solid var(--crimson-line);
+    }
+    .award-credit-banner {
+      margin-top: 22px; background: var(--surface); border: 1px solid var(--crimson-line);
+      border-left: 4px solid var(--gold); border-radius: 14px; padding: 20px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .coope-box {
       background: var(--surface); border: 1px solid var(--hairline); border-left: 4px solid var(--crimson);
-      border-radius: 14px; padding: 22px 24px; box-shadow: var(--shadow-sm);
-      display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap;
+      border-radius: 16px; padding: 26px; box-shadow: var(--shadow-sm);
+    }
+    .coope-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+      padding-bottom: 18px; border-bottom: 1px solid var(--hairline); margin-bottom: 18px;
     }
     .coope-brand { display: flex; align-items: center; gap: 16px; flex: 1; min-width: 260px; }
     .coope-logo-box { background: #FFFFFF; border: 1px solid #E3E2DD; border-radius: 12px; padding: 8px; flex-shrink: 0; }
-    .coope-logo-box img { width: 76px; height: 76px; object-fit: contain; display: block; }
+    .coope-logo-box img { width: 78px; height: 78px; object-fit: contain; display: block; }
+    .coope-mini {
+      background: var(--bg); border: 1px solid var(--hairline); border-radius: 12px; padding: 16px 18px;
+    }
+    .coope-mini h4 { margin: 0 0 6px; font-size: 15px; font-weight: 800; color: var(--ink); }
+    .coope-mini p { margin: 0; font-size: 13.4px; color: var(--muted); }
+    .sec-shield-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 8px 14px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #A7F3D0; font-size: 12px; font-weight: 700; white-space: nowrap;
+    }
 
     /* Formulario y Mapa */
     .inp {
@@ -536,11 +585,41 @@
     }
     .ftr-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
 
+    /* Mobile-First + Offline-First Ergonomics */
+    .circ-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 14px; }
+    .circ-table { width: 100%; border-collapse: collapse; font-size: 13.4px; }
+    .circ-table th, .circ-table td {
+      text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--hairline);
+    }
+    .circ-table th {
+      font-size: 11.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--accent); background: var(--bg);
+    }
+    .circ-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+    .offline-pill {
+      display: none; position: fixed; bottom: max(14px, env(safe-area-inset-bottom)); left: 50%;
+      transform: translateX(-50%); z-index: 300;
+      background: #0F172A; color: #F8FAFC; border: 1px solid var(--crimson-line);
+      border-radius: 999px; padding: 8px 16px; font-size: 12.2px; font-weight: 700;
+      box-shadow: var(--shadow-lg);
+    }
+    .offline-pill.show { display: inline-flex; align-items: center; gap: 8px; }
+
     @media (max-width: 960px) {
+      .container { padding: 0 16px; }
       .hero-grid, .grid-2, .grid-3, .timeline { grid-template-columns: 1fr; }
       .metrics-bar { grid-template-columns: repeat(2, 1fr); }
       .metric { border-bottom: 1px solid var(--hairline); }
-      .nav-row { justify-content: center; }
+      .nav-row { justify-content: center; gap: 8px; }
+      .nav-links {
+        flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start;
+        -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 2px 2px 6px;
+        width: 100%; scroll-snap-type: x proximity;
+      }
+      .nav-links::-webkit-scrollbar { display: none; }
+      .nav-links a { flex: 0 0 auto; scroll-snap-align: start; min-height: 40px; display: inline-flex; align-items: center; }
+      .btn { min-height: 44px; }
+      footer { padding-bottom: calc(38px + env(safe-area-inset-bottom)); }
     }
   </style>
 </head>
@@ -578,13 +657,15 @@
 
       <div class="nav-row">
         <nav class="nav-links" aria-label="Navegación principal">
-          <a href="#galeria" data-i18n="navGaleria">Instalaciones</a>
-          <a href="#historia" data-i18n="navAntecedentes">Antecedentes</a>
-          <a href="#organigrama" data-i18n="navOrg">Organigrama Institucional</a>
-          <a href="#nosotros" data-i18n="navIdentidad">Identidad</a>
-          <a href="#especialidades" data-i18n="navEspecialidades">Especialidades</a>
-          <a href="#normativa" data-i18n="navNoticias">Noticias y Circulares</a>
-          <a href="#contacto" data-i18n="navUbicacion">Ubicación</a>
+          <a href="#inicio" class="tab-link tab-active" data-tab="inicio" data-i18n="navInicio">Inicio</a>
+          <a href="#galeria" class="tab-link" data-tab="galeria" data-i18n="navGaleria">Instalaciones</a>
+          <a href="#historia" class="tab-link" data-tab="historia" data-i18n="navAntecedentes">Antecedentes</a>
+          <a href="#logros" class="tab-link" data-tab="logros" data-i18n="navLogros">Logros</a>
+          <a href="#organigrama" class="tab-link" data-tab="organigrama" data-i18n="navOrg">Organigrama Institucional</a>
+          <a href="#nosotros" class="tab-link" data-tab="nosotros" data-i18n="navIdentidad">Identidad</a>
+          <a href="#especialidades" class="tab-link" data-tab="especialidades" data-i18n="navEspecialidades">Especialidades</a>
+          <a href="#normativa" class="tab-link" data-tab="normativa" data-i18n="navNoticias">Noticias y Circulares</a>
+          <a href="#contacto" class="tab-link" data-tab="contacto" data-i18n="navUbicacion">Ubicación</a>
         </nav>
 
         <div class="nav-utils">
@@ -617,8 +698,8 @@
     </div>
   </header>
 
-  <!-- 3. Hero Editorial Inspirado en Harvard & Cambridge -->
-  <section id="inicio" class="hero-section">
+  <!-- 3. Vista Inicio (Hero Editorial Inspirado en Harvard & Cambridge) -->
+  <section id="inicio" class="hero-section tab-view active-view" data-view="inicio">
     <div class="container">
       <div class="hero-grid">
         <div>
@@ -632,20 +713,17 @@
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="tel:+50622617445" data-i18n="ctaCall">📞 Llamar al Colegio</a>
-            <a class="btn btn-outline" href="#normativa" data-i18n="ctaNews">📢 Noticias y Circulares</a>
-            <a class="btn btn-outline" href="#galeria" data-i18n="ctaPhotos">📸 Ver Campus y Gimnasio</a>
-            <a class="btn btn-practica" href="https://www.practicatecnica.com/" target="_blank" rel="noopener noreferrer">
-              <span><span data-i18n="ctaGo">Ir a</span> <span class="pt-prac">prac</span><span class="pt-tica">TICA</span></span>
-              <img src="buho-original.svg" width="24" height="24" alt="Búho pracTICA" />
-            </a>
+            <a class="btn btn-outline tab-link" href="#logros" data-tab="logros" data-i18n="ctaAwards">🏆 Logros y Premios</a>
+            <a class="btn btn-outline tab-link" href="#normativa" data-tab="normativa" data-i18n="ctaNews">📢 Noticias y Circulares</a>
+            <a class="btn btn-outline tab-link" href="#galeria" data-tab="galeria" data-i18n="ctaPhotos">📸 Ver Campus y Gimnasio</a>
           </div>
         </div>
 
         <div class="hero-showcase">
           <div class="hero-photo-frame">
-            <img class="zoomable-photo" src="img/ctp_fachada.jpg" alt="Entrada y fachada del Colegio Técnico Profesional Mercedes Norte, Heredia" data-caption="Entrada principal y fachada del Colegio Técnico Profesional Mercedes Norte — Heredia, Costa Rica." />
+            <img class="zoomable-photo" src="img/zonas_verdes_real.jpg" alt="Campus, rampas accesibles y zonas verdes del Colegio Técnico Profesional Mercedes Norte, Heredia" data-caption="Pabellones, rampas accesibles y zonas verdes del Colegio Técnico Profesional Mercedes Norte — Heredia, Costa Rica." />
             <div class="hero-photo-caption">
-              <span data-i18n="heroPhotoCap">Entrada y Campus · CTP Mercedes Norte, Heredia</span>
+              <span data-i18n="heroPhotoCap">Campus, Rampas y Zonas Verdes · CTP Mercedes Norte, Heredia</span>
               <span>🔍</span>
             </div>
           </div>
@@ -657,10 +735,10 @@
               <span data-i18n="lblShield">Escudo Oficial</span>
             </div>
             <div class="emblem-unit">
-              <div class="emblem-rosa-box">
+              <a class="emblem-rosa-box" href="https://www.ctpmercedesnorte.com/loginAdmin.aspx" target="_blank" rel="noopener noreferrer" title="Sistema Institucional CTPMN" aria-label="Rosa de los Vientos — Acceso al Sistema Institucional">
                 <img src="img/logoCTPMN.png" alt="Logo Oficial Rosa de los Vientos CTPMN" class="rosa-light" />
                 <img src="img/logoCTPMN-dark.png" alt="Logo Oficial Rosa de los Vientos CTPMN" class="rosa-dark" />
-              </div>
+              </a>
               <span data-i18n="lblRosa">Rosa de los Vientos</span>
             </div>
             <div class="emblem-unit">
@@ -683,7 +761,7 @@
 
   <main class="container">
     <!-- 4. Galería Real del Campus, Entrada, Gimnasio, Cancha, Aulas y Heredia -->
-    <section id="galeria" class="sec">
+    <section id="galeria" class="sec tab-view" data-view="galeria">
       <div class="sec-head">
         <span class="eyebrow" data-i18n="galEyebrow">Recorrido Fotográfico Real · Toca cualquier foto para ampliar</span>
         <h2 data-i18n="galTitle">Entrada, Gimnasio, Cancha, Aulas y Heredia</h2>
@@ -693,12 +771,12 @@
       <div class="grid-2" style="margin-bottom:24px;">
         <article class="photo-card">
           <div class="photo-frame">
-            <img class="zoomable-photo" src="img/gimnasio2.jpg" alt="Gimnasio y cancha techada con graderías del CTP Mercedes Norte" data-caption="Gimnasio multiuso techado y graderías del Colegio Técnico Profesional Mercedes Norte." />
+            <img class="zoomable-photo" src="img/gimnasio_cerrado.jpg" alt="Gimnasio y cancha techada con cierre perimetral norte, sur y oeste del CTP Mercedes Norte" data-caption="Cancha techada con graderías y cierre perimetral en los costados norte, sur y oeste — CTP Mercedes Norte." />
           </div>
           <div class="photo-body">
             <span class="tag" data-i18n="tagGym">Gimnasio, Cancha y Graderías</span>
-            <h3 data-i18n="cardGymT">Cancha Techada y Gimnasio Multiuso</h3>
-            <p data-i18n="cardGymP">Amplia cancha techada con graderías para educación física, torneos deportivos, convivencia estudiantil y ceremonias bajo techo todo el año.</p>
+            <h3 data-i18n="cardGymT">Cancha Techada con Cierre Perimetral y Graderías</h3>
+            <p data-i18n="cardGymP">Amplia cancha techada con graderías y cierre perimetral en los costados norte, sur y oeste, diseñada para educación física, torneos deportivos, convivencia y graduaciones todo el año.</p>
           </div>
         </article>
         <article class="photo-card">
@@ -724,7 +802,7 @@
       <div class="grid-3">
         <article class="photo-card compact gal-item" data-cat="campus">
           <div class="photo-frame">
-            <img class="zoomable-photo" src="img/ctp_fachada.jpg" alt="Entrada principal y fachada del CTP Mercedes Norte" data-caption="Entrada principal del Colegio Técnico Profesional Mercedes Norte." />
+            <img class="zoomable-photo" src="img/ctp_fachada_luz.jpg" alt="Entrada principal y pabellones del CTP Mercedes Norte" data-caption="Pabellones y rampas principales del Colegio Técnico Profesional Mercedes Norte." />
           </div>
           <div class="photo-body">
             <span class="tag">Entrada Principal</span>
@@ -734,7 +812,7 @@
         </article>
         <article class="photo-card compact gal-item" data-cat="gimnasio">
           <div class="photo-frame">
-            <img class="zoomable-photo" src="img/gimnasio.jpg" alt="Cancha techada vista interior" data-caption="Vista interior de la cancha techada del CTP Mercedes Norte." />
+            <img class="zoomable-photo" src="img/gimnasio_cerrado.jpg" alt="Cancha techada cerrada en sus costados norte, sur y oeste" data-caption="Vista interior de la cancha techada con cierre perimetral norte, sur y oeste — CTP Mercedes Norte." />
           </div>
           <div class="photo-body">
             <span class="tag">Deporte y Recreación</span>
@@ -744,7 +822,7 @@
         </article>
         <article class="photo-card compact gal-item" data-cat="gimnasio">
           <div class="photo-frame">
-            <img class="zoomable-photo" src="img/auditorio2.jpg" alt="Auditorio y sala audiovisual para graduaciones" data-caption="Auditorio y sala audiovisual para graduaciones y actos académicos." />
+            <img class="zoomable-photo" src="img/auditorio_real.jpg" alt="Auditorio institucional del CTP Mercedes Norte para graduaciones y actos académicos" data-caption="Auditorio institucional equipado para graduaciones, foros y actos académicos — CTP Mercedes Norte." />
           </div>
           <div class="photo-body">
             <span class="tag">Graduaciones</span>
@@ -754,7 +832,7 @@
         </article>
         <article class="photo-card compact gal-item" data-cat="campus">
           <div class="photo-frame">
-            <img class="zoomable-photo" src="img/ctp_campus.jpg" alt="Edificios, rampas y escaleras del campus" data-caption="Edificios, pasillos, rampas accesibles y áreas abiertas del campus." />
+            <img class="zoomable-photo" src="img/ctp_campus_luz.jpg" alt="Edificios, rampas y escaleras del campus" data-caption="Edificios, pasillos, rampas accesibles y patio interior del campus." />
           </div>
           <div class="photo-body">
             <span class="tag">Accesibilidad Ley 7600</span>
@@ -824,12 +902,12 @@
         </article>
         <article class="photo-card compact gal-item" data-cat="verdes">
           <div class="photo-frame">
-            <img class="zoomable-photo" src="img/campus_verde2.jpg" alt="Zonas verdes y plaza con zacate" data-caption="Zonas verdes, jardines y espacios abiertos de convivencia del CTP Mercedes Norte." />
+            <img class="zoomable-photo" src="img/zonas_verdes_real.jpg" alt="Zonas verdes, jardines cuidados y plaza del CTP Mercedes Norte" data-caption="Zonas verdes, jardines cuidados y plaza central del CTP Mercedes Norte, Heredia." />
           </div>
           <div class="photo-body">
             <span class="tag">Entorno Saludable</span>
-            <h3>Zonas Verdes y Plaza</h3>
-            <p>Áreas verdes con zacate y jardines cuidados que promueven cultura ambiental y paz.</p>
+            <h3>Zonas Verdes y Jardines</h3>
+            <p>Amplias zonas verdes con zacate y jardines cuidadosamente mantenidos que fomentan cultura ambiental y bienestar.</p>
           </div>
         </article>
         <article class="photo-card compact gal-item" data-cat="verdes">
@@ -846,7 +924,7 @@
     </section>
 
     <!-- 5. Antecedentes Institucionales (Fundado el 8 de febrero de 2012) -->
-    <section id="historia" class="sec">
+    <section id="historia" class="sec tab-view" data-view="historia">
       <div class="sec-head">
         <span class="eyebrow" data-i18n="antEyebrow">Fundado el 8 de febrero de 2012 · Heredia</span>
         <h2 data-i18n="antTitle">Antecedentes Institucionales</h2>
@@ -876,8 +954,55 @@
       </div>
     </section>
 
+    <!-- 5B. Logros, Premios y Reconocimientos Verificados (Estudiantes y Docentes) -->
+    <section id="logros" class="sec tab-view" data-view="logros">
+      <div class="sec-head">
+        <span class="eyebrow" data-i18n="awEyebrow">Excelencia Comprobada · Estudiantes y Docentes</span>
+        <h2 data-i18n="awTitle">Logros, Premios y Reconocimientos</h2>
+        <p data-i18n="awSub">Distinciones nacionales e internacionales alcanzadas por el estudiantado y el equipo docente asesor del Colegio Técnico Profesional Mercedes Norte en innovación, ingeniería y emprendimiento.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="award-card">
+          <span class="award-badge" data-i18n="aw1Tag">🏆 ExpoTÉCNICA Nacional · MEP</span>
+          <h3 data-i18n="aw1Title">Podio Nacional en Desafío STEAM (3.er Lugar — WiCare)</h3>
+          <p data-i18n="aw1Body">El proyecto «Sistema de Monitoreo Inteligente WiCare» alcanzó el tercer lugar a nivel nacional en la categoría Desafío STEAM de la ExpoTÉCNICA Nacional del MEP, reflejando la preparación técnica de nuestros estudiantes y la guía de sus docentes asesores.</p>
+        </article>
+
+        <article class="award-card">
+          <span class="award-badge" data-i18n="aw2Tag">🥇 Junior Achievement · Campeones «La Compañía»</span>
+          <h3 data-i18n="aw2Title">Ganadores de «La Compañía» y Proyección Internacional (BookMart / FIE)</h3>
+          <p data-i18n="aw2Body">El CTP Mercedes Norte se consagró ganador del programa «La Compañía» de Junior Achievement Costa Rica este año, sumándose a hitos previos como la microempresa estudiantil BookMart (marcapáginas inteligente con cronómetro digital de lectura) y su clasificación al Foro Internacional de Emprendedores (FIE).</p>
+        </article>
+
+        <article class="award-card">
+          <span class="award-badge" data-i18n="aw3Tag">⚙️ Retos Tecnológicos · Siemens</span>
+          <h3 data-i18n="aw3Title">Finalistas en Siemens Young Innovation Search</h3>
+          <p data-i18n="aw3Body">Equipos estudiantiles junto con sus docentes tutores han destacado y clasificado a instancias finales nacionales y regionales en retos de Siemens (Siemens Young Innovation Search), diseñando soluciones de automatización industrial con tecnología Siemens LOGO!.</p>
+        </article>
+
+        <article class="award-card">
+          <span class="award-badge" data-i18n="aw4Tag">🏎️ Innovación STEM · Intel, F1 in Schools y ExpoJOVEN</span>
+          <h3 data-i18n="aw4Title">Participación en Retos Intel, Fórmula 1 en las Escuelas y Ferias Técnicas</h3>
+          <p data-i18n="aw4Body">Nuestras seis especialidades impulsan proyectos de ingeniería, diseño y emprendimiento en desafíos STEM como Fórmula 1 en las Escuelas (F1 in Schools), iniciativas vinculadas a Intel Costa Rica y ferias regionales y nacionales ExpoTÉCNICA y ExpoJOVEN.</p>
+        </article>
+
+        <article class="award-card" style="grid-column: 1 / -1;">
+          <span class="award-badge" data-i18n="aw5Tag">🥇 Olimpiadas Nacionales · 1.er Lugar «Reto Contable»</span>
+          <h3 data-i18n="aw5Title">Campeones Nacionales en Olimpiadas «Reto Contable»</h3>
+          <p data-i18n="aw5Body">Estudiantes y docentes de la especialidad de Contabilidad del CTP Mercedes Norte conquistaron el primer lugar nacional en las Olimpiadas Nacionales «Reto Contable», consolidando el liderazgo académico de nuestra institución en Heredia y en todo el país.</p>
+        </article>
+      </div>
+
+      <div class="award-credit-banner">
+        <span class="tag" data-i18n="awCreditTag">Reconocimiento a nuestra Comunidad Educativa</span>
+        <h3 style="margin:4px 0 6px;font-size:22px;" data-i18n="awCreditTitle">Mérito compartido: Estudiantado Protagonista y Docentes Tutores</h3>
+        <p style="margin:0;font-size:14.2px;color:var(--muted);" data-i18n="awCreditBody">Cada premio y clasificación en competencias nacionales e internacionales pertenece a los estudiantes que innovan en nuestros laboratorios y a los docentes asesores y coordinadores técnicos que acompañan cada proyecto con vocación, disciplina y excelencia.</p>
+      </div>
+    </section>
+
     <!-- 6. Organigrama Institucional Oficial (MEP · CTP) -->
-    <section id="organigrama" class="sec">
+    <section id="organigrama" class="sec tab-view" data-view="organigrama">
       <div class="sec-head">
         <span class="eyebrow" data-i18n="orgEyebrow">Estructura Organizativa MEP · Colegio Técnico Profesional</span>
         <h2 data-i18n="orgTitle">Organigrama Institucional</h2>
@@ -971,7 +1096,7 @@
     </section>
 
     <!-- 7. Identidad: Misión, Visión, Objetivo General, Valores y Coopeconvivir R.L. -->
-    <section id="nosotros" class="sec">
+    <section id="nosotros" class="sec tab-view" data-view="nosotros">
       <div class="sec-head">
         <span class="eyebrow" data-i18n="idEyebrow">Principios Institucionales</span>
         <h2 data-i18n="idTitle">Misión, Visión, Objetivo General y Valores</h2>
@@ -1012,23 +1137,60 @@
         </div>
       </article>
 
-      <div class="coope-strip">
-        <div class="coope-brand">
-          <div class="coope-logo-box">
-            <img src="img/LOGO_COOPERATIVA.png" alt="Logo Oficial Coopeconvivir R.L." />
+      <div class="coope-box">
+        <div class="coope-head">
+          <div class="coope-brand">
+            <div class="coope-logo-box">
+              <img src="img/LOGO_COOPERATIVA.png" alt="Logo Oficial Coopeconvivir R.L." />
+            </div>
+            <div>
+              <span class="tag" data-i18n="coopeTag">Cooperativa Estudiantil de Servicios Múltiples</span>
+              <h3 style="margin:2px 0 5px;font-size:24px;">Coopeconvivir R.L.</h3>
+              <p style="margin:0;font-size:14px;color:var(--muted);" data-i18n="coopeIntro">Cooperativa estudiantil oficial del CTP Mercedes Norte, integrada y gestionada democráticamente por el estudiantado bajo los principios del cooperativismo escolar costarricense (MEP · INFOCOOP).</p>
+            </div>
           </div>
-          <div>
-            <span class="tag">Cooperativismo Estudiantil</span>
-            <h3 style="margin:2px 0 4px;font-size:21px;">Coopeconvivir R.L.</h3>
-            <p style="margin:0;font-size:13.8px;color:var(--muted);">Cooperativa estudiantil oficial del CTP Mercedes Norte que fomenta ahorro, liderazgo juvenil, transparencia y ayuda mutua.</p>
+          <a class="btn btn-primary tab-link" id="btn-coope-contact" href="#contacto" data-tab="contacto" data-i18n="coopeCta">🤝 Consultar e Inscribirse</a>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:16px;">
+          <div class="coope-mini">
+            <h4 data-i18n="coopeMisT">Misión de Coopeconvivir R.L.</h4>
+            <p data-i18n="coopeMisP">Responder a las necesidades de cada estudiante como asociado, ofreciendo servicios de calidad con rapidez, transparencia y eficiencia dentro del centro educativo.</p>
+          </div>
+          <div class="coope-mini">
+            <h4 data-i18n="coopeVisT">Visión de Coopeconvivir R.L.</h4>
+            <p data-i18n="coopeVisP">Consolidarse como una entidad estudiantil confiable y emprendedora que impulse el bienestar de sus asociados y el progreso de todo el CTP Mercedes Norte.</p>
           </div>
         </div>
-        <a class="btn btn-outline" href="https://www.ctpmercedesnorte.com/Coopeconvivir/coopeconvivir.aspx" target="_blank" rel="noopener noreferrer">Conocer Coopeconvivir →</a>
+
+        <div class="grid-2" style="margin-bottom:16px;">
+          <div class="coope-mini">
+            <h4 data-i18n="coopeS1T">🍽️ Soda y Alimentación Estudiantil</h4>
+            <p data-i18n="coopeS1P">Administración de servicios de soda escolar, venta ordenada de tiquetes y seguimiento claro de saldos estudiantiles para la jornada lectiva.</p>
+          </div>
+          <div class="coope-mini">
+            <h4 data-i18n="coopeS2T">📐 Papelería, Útiles e Implementos Técnicos</h4>
+            <p data-i18n="coopeS2P">Suministro oportuno de materiales didácticos, papelería, artículos institucionales e implementos de taller a precios solidarios para las familias.</p>
+          </div>
+          <div class="coope-mini">
+            <h4 data-i18n="coopeS3T">💡 Ahorro, Finanzas y Liderazgo Juvenil</h4>
+            <p data-i18n="coopeS3P">Formación práctica en educación financiera, ahorro responsable, emprendimiento juvenil y administración real de una empresa cooperativa.</p>
+          </div>
+          <div class="coope-mini">
+            <h4 data-i18n="coopeS4T">🌱 Reinversión Solidaria en el Colegio</h4>
+            <p data-i18n="coopeS4P">Los excedentes obtenidos se reinvierten en apoyos estudiantiles, actividades educativas, bienestar comunitario y mejoras del campus.</p>
+          </div>
+        </div>
+
+        <div class="coope-mini" style="border-left:3px solid var(--gold);">
+          <h4 data-i18n="coopeMemT">¿Qué implica ser asociado de Coopeconvivir R.L.?</h4>
+          <p data-i18n="coopeMemP">Ser asociado significa participar activamente con voz y voto en la Asamblea General bajo el principio democrático de «un asociado, un voto», aportar un capital social simbólico y reembolsable al egresar, disfrutar de beneficios preferenciales en servicios estudiantiles y asumir valores de solidaridad, ayuda mutua y rendición de cuentas.</p>
+        </div>
       </div>
     </section>
 
     <!-- 8. Especialidades Técnicas Oficiales -->
-    <section id="especialidades" class="sec">
+    <section id="especialidades" class="sec tab-view" data-view="especialidades">
       <div class="sec-head">
         <span class="eyebrow" data-i18n="espEyebrow">Oferta Académica y Técnica · MEP</span>
         <h2 data-i18n="espTitle">Especialidades Técnico Medio, Talleres y Sección Nocturna</h2>
@@ -1049,47 +1211,74 @@
     </section>
 
     <!-- 9. Noticias, Circulares y Normativa Institucional -->
-    <section id="normativa" class="sec">
+    <section id="normativa" class="sec tab-view" data-view="normativa">
       <div class="sec-head">
         <span class="eyebrow" data-i18n="newsEyebrow">Comunicación Oficial · Transparencia MEP</span>
         <h2 data-i18n="newsTitle">Noticias, Circulares y Normativa Institucional</h2>
         <p data-i18n="newsSub">Avisos oficiales del curso lectivo, circulares para familias, procedimiento de admisión a sétimo año y normativa interna vigente.</p>
       </div>
-      <div class="grid-2" style="margin-bottom:20px;">
+      <div class="grid-3" style="margin-bottom:20px;">
         <article class="card">
-          <span class="tag">Noticias del Curso Lectivo</span>
-          <h3>Avisos y Noticias Oficiales</h3>
-          <p>Comunicados sobre el Curso Lectivo 2026, listas de espera de cupos, matrícula, graduaciones y actividades cívicas.</p>
+          <span class="tag" data-i18n="normCardTag">Normativa Institucional · ctpmn.org</span>
+          <h3 data-i18n="normCardTitle">Normativa Interna 2026</h3>
+          <p data-i18n="normCardBody">Reglamento propio del CTP Mercedes Norte: disposiciones de sana convivencia, uso del uniforme oficial color vino, deberes y derechos en aulas, talleres y campus.</p>
+          <p style="margin-top:16px;">
+            <a class="btn btn-primary" href="/docs/Normativa-Interna-2026.pdf" target="_blank" rel="noopener noreferrer" data-i18n="btnNormPdf">📄 Descargar Normativa Interna (PDF)</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-i18n="reacTag">Normativa Nacional MEP · Sección Independiente</span>
+          <h3 data-i18n="reacTitle">REAC · Reglamento de Evaluación de los Aprendizajes y la Conducta</h3>
+          <p data-i18n="reacBody">Marco reglamentario nacional del Ministerio de Educación Pública (MEP) que regula la evaluación de los aprendizajes, componentes de calificación, pruebas de ampliación, promoción y valoración de la conducta estudiantil, separado de la normativa interna institucional.</p>
+          <p style="margin-top:16px;">
+            <a class="btn btn-outline tab-link" href="#contacto" data-tab="contacto" data-i18n="btnReacInfo">⚖️ Consultar REAC en Comité de Evaluación</a>
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-i18n="admDocTag">Documentación Oficial · ctpmn.org</span>
+          <h3 data-i18n="admDocTitle">Admisión Sétimo 2026–2027 y Trámites</h3>
+          <p data-i18n="admDocBody">Procedimiento oficial modificado de ingreso a sétimo año, requisitos documentales, comunicados del curso lectivo 2026–2027 y contacto directo con Secretaría.</p>
           <p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
-            <a class="btn btn-primary" href="https://www.ctpmercedesnorte.com/" target="_blank" rel="noopener noreferrer">📰 Ver Noticias</a>
+            <a class="btn btn-primary" href="/docs/Admision-Setimo-2026-2027.pdf" target="_blank" rel="noopener noreferrer" data-i18n="btnAdmPdf">📋 Descargar Admisión 7.° (PDF)</a>
             <a class="btn btn-outline" href="tel:+50622617445">📞 Llamar a Secretaría</a>
           </p>
         </article>
-        <article class="card">
-          <span class="tag">Circulares y Protocolos MEP</span>
-          <h3>Circulares Oficiales</h3>
-          <p>Circulares de Dirección, horarios especiales, protocolos MEP y documentos administrativos para padres, madres y estudiantes.</p>
-          <p style="margin-top:16px;"><a class="btn btn-primary" href="https://www.ctpmercedesnorte.com/CircularesDocumentos/circulares.aspx" target="_blank" rel="noopener noreferrer">📢 Abrir Circulares y Documentos</a></p>
-        </article>
       </div>
-      <div class="grid-2">
-        <article class="card">
-          <span class="tag">Reglamento Vigente</span>
-          <h3>Normativa Interna 2026 (PDF)</h3>
-          <p>Disposiciones de sana convivencia, deberes, derechos y uso correcto del uniforme oficial color vino.</p>
-          <p style="margin-top:16px;"><a class="btn btn-outline" href="https://www.ctpmercedesnorte.com/Archivo/Normativa%20Interna%20Vigente%202026.2.pdf" target="_blank" rel="noopener noreferrer">📄 Descargar Normativa PDF</a></p>
-        </article>
-        <article class="card">
-          <span class="tag">Nuevo Ingreso</span>
-          <h3>Admisión Sétimo 2026–2027 (PDF)</h3>
-          <p>Procedimiento modificado, requisitos y fechas oficiales para aspirantes de nuevo ingreso a sétimo año.</p>
-          <p style="margin-top:16px;"><a class="btn btn-outline" href="https://www.ctpmercedesnorte.com/Archivo/Procedimiento%20%20Modificado%207%202026-2027%20CTP%20MN.pdf" target="_blank" rel="noopener noreferrer">📋 Ver Procedimiento PDF</a></p>
-        </article>
-      </div>
+
+      <article class="card">
+        <span class="tag" data-i18n="circBoardTag">Circulares Oficiales · DREH · Circuito 02</span>
+        <h3 data-i18n="circBoardTitle">Tablero de Circulares Oficiales Recientes</h3>
+        <p data-i18n="circBoardSub">Registro centralizado de las últimas circulares oficiales de la Dirección Institucional (solicita copia autenticada directamente en Secretaría o por correo MEP).</p>
+        <div class="circ-table-wrap">
+          <table class="circ-table" aria-label="Circulares Oficiales CTP Mercedes Norte">
+            <thead>
+              <tr>
+                <th data-i18n="circColCode">Oficio / Código</th>
+                <th data-i18n="circColDesc">Descripción Oficial</th>
+                <th data-i18n="circColDate">Fecha</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="circ-code">DREH-SEC02-CTPMN-DIR-607-2026</td><td>Calendario II Prueba de Ampliación</td><td>09/12/2026</td></tr>
+              <tr><td class="circ-code">DREH-SEC02-CTPMN-588-2026</td><td>Inicio Curso Lectivo 10.°, 11.° y 12.° — 2027</td><td>04/12/2026</td></tr>
+              <tr><td class="circ-code">DREH-SEC02-CTPMN-577-2026</td><td>Entrega de Certificados 9.° — 2026</td><td>30/11/2026</td></tr>
+              <tr><td class="circ-code">DREH-SEC02-CTPMN-DIR-527-2026</td><td>Prueba de Ampliación 9.° — 2026</td><td>23/11/2026</td></tr>
+              <tr><td class="circ-code">DREH-SEC02-CTPMN-563-2026</td><td>Calendario Pruebas de Ampliación</td><td>23/11/2026</td></tr>
+              <tr><td class="circ-code">DREH-SEC02-CTPMN-554-2026</td><td>Entrega de Notas 9.° — 2026</td><td>16/11/2026</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-outline tab-link" href="#contacto" data-tab="contacto" data-i18n="btnReqCirc">✉️ Solicitar copia en Secretaría</a>
+          <a class="btn btn-outline" href="tel:+50622617445" data-i18n="ctaCall">📞 Llamar al Colegio</a>
+        </p>
+      </article>
     </section>
 
     <!-- 10. Ubicación GPS, Google Maps, Waze y Formulario de Contacto -->
-    <section id="contacto" class="sec">
+    <section id="contacto" class="sec tab-view" data-view="contacto">
       <div class="sec-head">
         <span class="eyebrow" data-i18n="locEyebrow">Contacto Directo y GPS</span>
         <h2 data-i18n="locTitle">Ubicación GPS, Google Maps y Formulario</h2>
@@ -1099,14 +1288,14 @@
         <div class="card">
           <span class="tag">GPS Verificado · Heredia</span>
           <h3>📍 Cómo Llegar y Teléfonos</h3>
-          <p><strong>Dirección:</strong> 400 metros norte de la Iglesia Católica de Mercedes Norte, Heredia (Dirección Regional de Enseñanza Heredia · Circuito 02).</p>
+          <p><strong data-i18n="locAddrLbl">Dirección:</strong> <span data-i18n="locAddrVal">400 metros norte de la Iglesia Católica de Mercedes Norte, Heredia (Dirección Regional de Enseñanza Heredia · Circuito 02).</span></p>
           <p style="margin-top:6px;"><strong>GPS:</strong> <code>10.01183° N, 84.12989° O</code> · <strong>Plus Code:</strong> <code>2V6C+P2Q Heredia</code></p>
-          <p style="margin-top:6px;"><strong>Teléfonos:</strong> <a href="tel:+50622617445" style="color:var(--accent);font-weight:700;">(506) 2261-7445</a> · <a href="tel:+50622605090" style="color:var(--accent);font-weight:700;">(506) 2260-5090</a><br/>
-          <strong>Correo oficial MEP:</strong> <a href="mailto:ctp.mercedes.norte@mep.go.cr" style="color:var(--accent);font-weight:700;">ctp.mercedes.norte@mep.go.cr</a></p>
+          <p style="margin-top:6px;"><strong data-i18n="locPhoneLbl">Teléfonos:</strong> <a href="tel:+50622617445" style="color:var(--accent);font-weight:700;">(506) 2261-7445</a> · <a href="tel:+50622605090" style="color:var(--accent);font-weight:700;">(506) 2260-5090</a><br/>
+          <strong data-i18n="locEmailLbl">Correo oficial MEP:</strong> <a href="mailto:ctp.mercedes.norte@mep.go.cr" style="color:var(--accent);font-weight:700;">ctp.mercedes.norte@mep.go.cr</a></p>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
-            <a class="btn btn-primary" href="tel:+50622617445">📞 Llamar al Colegio</a>
-            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=10.01183,-84.12989" target="_blank" rel="noopener noreferrer">🗺️ Google Maps</a>
-            <a class="btn btn-outline" href="https://waze.com/ul?ll=10.01183,-84.12989&navigate=yes" target="_blank" rel="noopener noreferrer">🚗 Waze</a>
+            <a class="btn btn-primary" href="tel:+50622617445" data-i18n="ctaCall">📞 Llamar al Colegio</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=10.01183,-84.12989" target="_blank" rel="noopener noreferrer" data-i18n="btnMaps">🗺️ Google Maps</a>
+            <a class="btn btn-outline" href="https://waze.com/ul?ll=10.01183,-84.12989&navigate=yes" target="_blank" rel="noopener noreferrer" data-i18n="btnWaze">🚗 Waze</a>
           </div>
           <iframe class="map-frame" title="Mapa GPS CTP Mercedes Norte, Heredia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=10.01183,-84.12989&z=16&output=embed"></iframe>
         </div>
@@ -1117,22 +1306,23 @@
           <p style="margin-bottom:14px;" data-i18n="formSub">Envía tus consultas sobre admisión, especialidades, sección nocturna o trámites directamente al correo oficial MEP.</p>
           <form id="ctpmn-contact-form">
             <label for="f-nombre" style="display:block;font-size:12.5px;font-weight:700;margin-bottom:4px;" data-i18n="lblName">Nombre completo</label>
-            <input id="f-nombre" class="inp" type="text" required placeholder="Ej. María Rodríguez Castro" />
+            <input id="f-nombre" class="inp" type="text" maxlength="120" required placeholder="Ej. María Rodríguez Castro" />
 
             <label for="f-correo" style="display:block;font-size:12.5px;font-weight:700;margin-bottom:4px;" data-i18n="lblEmail">Correo electrónico</label>
-            <input id="f-correo" class="inp" type="email" required placeholder="correo@ejemplo.com" />
+            <input id="f-correo" class="inp" type="email" maxlength="140" required placeholder="correo@ejemplo.com" />
 
             <label for="f-asunto" style="display:block;font-size:12.5px;font-weight:700;margin-bottom:4px;" data-i18n="lblSubject">Asunto</label>
             <select id="f-asunto" class="inp">
-              <option value="Admisión y Matrícula (7.° / 10.°)">Admisión y Matrícula (7.° / 10.°)</option>
-              <option value="Información de Especialidades Técnicas">Información de Especialidades Técnicas</option>
-              <option value="Sección Técnica Nocturna">Sección Técnica Nocturna</option>
-              <option value="Normativa y Trámites de Secretaría">Normativa y Trámites de Secretaría</option>
-              <option value="Consulta General">Consulta General</option>
+              <option value="Admisión y Matrícula (7.° / 10.°)" data-i18n="optAdm">Admisión y Matrícula (7.° / 10.°)</option>
+              <option value="Información de Especialidades Técnicas" data-i18n="optEsp">Información de Especialidades Técnicas</option>
+              <option value="Sección Técnica Nocturna" data-i18n="optNoc">Sección Técnica Nocturna</option>
+              <option value="Coopeconvivir R.L. (Asociados y Servicios)" data-i18n="optCoope">Coopeconvivir R.L. (Asociados y Servicios)</option>
+              <option value="Normativa y Trámites de Secretaría" data-i18n="optNorm">Normativa y Trámites de Secretaría</option>
+              <option value="Consulta General" data-i18n="optGen">Consulta General</option>
             </select>
 
             <label for="f-mensaje" style="display:block;font-size:12.5px;font-weight:700;margin-bottom:4px;" data-i18n="lblMsg">Mensaje</label>
-            <textarea id="f-mensaje" class="inp" rows="4" required placeholder="Escribe tu consulta para el CTP Mercedes Norte..."></textarea>
+            <textarea id="f-mensaje" class="inp" rows="4" maxlength="1500" required placeholder="Escribe tu consulta para el CTP Mercedes Norte..."></textarea>
 
             <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="btnSend">Enviar consulta al correo oficial MEP</button>
             <div id="ctpmn-form-status" role="status" aria-live="polite" style="margin-top:10px;font-size:13px;font-weight:700;color:var(--accent);"></div>
@@ -1141,6 +1331,9 @@
       </div>
     </section>
   </main>
+
+  <!-- Aviso Offline-First -->
+  <div id="offline-pill" class="offline-pill" role="status" aria-live="polite">⚡ Modo Sin Conexión activo · Contenido oficial en caché</div>
 
   <!-- Lightbox de Galería -->
   <div id="ctpmn-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía">
@@ -1153,20 +1346,22 @@
     <div class="container ftr-inner">
       <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
         <img src="img/escudo-oficial-original.png" alt="Escudo Oficial CTP Mercedes Norte" width="38" height="54" style="display:block;" />
-        <img src="img/logoCTPMN-dark.png" alt="Logo Rosa de los Vientos CTPMN" height="44" style="display:block;" />
+        <a href="https://www.ctpmercedesnorte.com/loginAdmin.aspx" target="_blank" rel="noopener noreferrer" title="Sistema Institucional CTPMN" aria-label="Rosa de los Vientos — Acceso al Sistema Institucional" style="display:inline-flex;">
+          <img src="img/logoCTPMN-dark.png" alt="Logo Rosa de los Vientos CTPMN" height="44" style="display:block;" />
+        </a>
         <div>
-          <strong style="color:#FFFFFF;">© Colegio Técnico Profesional Mercedes Norte · Fundado en 2012</strong><br/>
-          Ministerio de Educación Pública (MEP) · Gobierno de Costa Rica · Dirección Regional de Enseñanza Heredia · Circuito 02
+          <strong style="color:#FFFFFF;" data-i18n="ftrOrg">© Colegio Técnico Profesional Mercedes Norte · Fundado en 2012</strong><br/>
+          <span data-i18n="ftrMep">Ministerio de Educación Pública (MEP) · Gobierno de Costa Rica · Dirección Regional de Enseñanza Heredia · Circuito 02</span>
           <details style="margin-top:6px;font-size:11.5px;color:#94A3B8;">
-            <summary style="cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:4px;opacity:0.78;text-decoration:underline;text-underline-offset:3px;">Acerca de</summary>
+            <summary style="cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:4px;opacity:0.78;text-decoration:underline;text-underline-offset:3px;" data-i18n="aboutBtn">Acerca de</summary>
             <div style="margin-top:4px;color:#CBD5E1;" data-i18n="footerCredits">Acerca de este portal: Diseño y desarrollo institucional realizado por el docente Lic. Max Salazar Sánchez (BDS &lt;devs&gt;).</div>
           </details>
         </div>
       </div>
-      <a class="btn btn-practica" href="https://www.practicatecnica.com/" target="_blank" rel="noopener noreferrer">
-        <span><span data-i18n="ctaGo">Ir a</span> <span class="pt-prac">prac</span><span class="pt-tica">TICA</span></span>
-        <img src="buho-original.svg" width="24" height="24" alt="Búho pracTICA" />
-      </a>
+      <div class="sec-shield-pill" title="10 Anillos de Seguridad Perimetral Activos: Edge DDoS, TLS 1.3 HSTS, CSP, COOP/CORP, Anti-Clickjacking, Permissions-Policy, Referrer-Policy, Cero-POST, PWA Same-Origin y SPF/DMARC">
+        <span>🛡️</span>
+        <span data-i18n="secPill">10 Anillos · TLS 1.3 · DDoS Edge</span>
+      </div>
     </div>
   </footer>
 
