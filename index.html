@@ -182,14 +182,12 @@
       display: inline-flex; align-items: center; justify-content: center;
     }
     .brand-rosa-pill img {
-      height: 52px; width: auto; max-width: 165px; object-fit: contain; display: block;
-      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.25));
+      height: 54px; width: auto; max-width: 170px; object-fit: contain; display: block;
     }
-    body.theme-dark .brand-rosa-pill img,
-    body.theme-dark .emblem-rosa-box img,
-    body.theme-dark .ftr-rosa-img {
-      filter: drop-shadow(0 0 1.2px rgba(255, 255, 255, 0.85)) drop-shadow(0 4px 14px rgba(0, 0, 0, 0.55));
-    }
+    .rosa-dark { display: none !important; }
+    .rosa-light { display: block !important; }
+    body.theme-dark .rosa-dark { display: block !important; }
+    body.theme-dark .rosa-light { display: none !important; }
 
     /* Barra de Navegación + Controles Multilingüe, Tema y pracTICA */
     .nav-row {
@@ -209,19 +207,33 @@
     .nav-utils {
       display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
     }
-    .lang-bar {
-      display: inline-flex; align-items: center; gap: 2px;
-      background: var(--surface-alt); border: 1px solid var(--hairline);
-      border-radius: 999px; padding: 3px;
+    /* Selector Multilingüe Internacional Elegante (8 idiomas con menú desplegable refinado) */
+    .lang-menu-wrap { position: relative; }
+    .lang-trigger {
+      display: inline-flex; align-items: center; gap: 7px;
+      height: 36px; padding: 0 12px; border-radius: 999px;
+      background: var(--surface-alt); color: var(--ink);
+      border: 1px solid var(--hairline);
+      font-family: inherit; font-size: 12.4px; font-weight: 700; cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
-    .lang-btn {
-      border: 0; background: transparent; color: var(--muted);
-      font-family: inherit; font-size: 11.5px; font-weight: 800; letter-spacing: 0.04em;
-      padding: 5px 10px; border-radius: 999px; cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease;
+    .lang-trigger:hover { border-color: var(--crimson); }
+    .lang-dropdown {
+      display: none; position: absolute; right: 0; top: calc(100% + 8px); z-index: 220;
+      min-width: 215px; background: var(--surface); border: 1px solid var(--hairline);
+      border-radius: 14px; padding: 6px; box-shadow: var(--shadow-lg);
     }
-    .lang-btn:hover { color: var(--ink); }
-    .lang-btn.active { background: var(--crimson); color: #FFFFFF; box-shadow: 0 2px 8px rgba(125, 15, 53, 0.28); }
+    .lang-dropdown.open { display: grid; grid-template-columns: 1fr; gap: 2px; }
+    .lang-opt {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      width: 100%; border: 0; background: transparent; color: var(--text);
+      padding: 8px 11px; border-radius: 9px; text-align: left;
+      font-family: inherit; font-size: 12.8px; font-weight: 600; cursor: pointer;
+      transition: background 0.14s ease, color 0.14s ease;
+    }
+    .lang-opt:hover { background: var(--surface-alt); color: var(--ink); }
+    .lang-opt.active { background: var(--crimson); color: #FFFFFF; font-weight: 800; }
+    .lang-opt small { font-size: 10.5px; opacity: 0.78; font-weight: 700; }
     .btn-theme {
       height: 36px; width: 36px; border-radius: 8px; padding: 0;
       border: 1px solid var(--hairline); background: var(--surface); color: var(--ink);
@@ -515,7 +527,8 @@
             <span class="brand-sub" data-i18n="brandSub">Fundado en 2012 · Heredia, Costa Rica</span>
           </span>
           <span class="brand-rosa-pill" title="Logo Oficial CTPMN — Rosa de los Vientos">
-            <img src="img/logoCTPMN.png" alt="Logo Oficial Rosa de los Vientos CTPMN" />
+            <img src="img/logoCTPMN.png" alt="Logo Oficial Rosa de los Vientos CTPMN" class="rosa-light" />
+            <img src="img/logoCTPMN-dark.png" alt="Logo Oficial Rosa de los Vientos CTPMN" class="rosa-dark" />
           </span>
         </a>
       </div>
@@ -532,11 +545,22 @@
         </nav>
 
         <div class="nav-utils">
-          <div class="lang-bar" role="group" aria-label="Idioma del portal">
-            <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true" title="Español">ES</button>
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" title="English">EN</button>
-            <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false" title="Français">FR</button>
-            <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false" title="Português">PT</button>
+          <div class="lang-menu-wrap" id="lang-menu-wrap">
+            <button type="button" id="lang-trigger" class="lang-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Seleccionar idioma">
+              <span>🌐</span>
+              <span id="lang-current-label">Español</span>
+              <span style="font-size:10px;opacity:0.75;">▾</span>
+            </button>
+            <div id="lang-dropdown" class="lang-dropdown" role="listbox" aria-label="Idiomas disponibles">
+              <button type="button" class="lang-opt active" data-lang="es" role="option" aria-selected="true"><span>🇨🇷 Español</span><small>ES</small></button>
+              <button type="button" class="lang-opt" data-lang="en" role="option" aria-selected="false"><span>🇬🇧 English</span><small>EN</small></button>
+              <button type="button" class="lang-opt" data-lang="fr" role="option" aria-selected="false"><span>🇫🇷 Français</span><small>FR</small></button>
+              <button type="button" class="lang-opt" data-lang="pt" role="option" aria-selected="false"><span>🇧🇷 Português</span><small>PT</small></button>
+              <button type="button" class="lang-opt" data-lang="de" role="option" aria-selected="false"><span>🇩🇪 Deutsch</span><small>DE</small></button>
+              <button type="button" class="lang-opt" data-lang="it" role="option" aria-selected="false"><span>🇮🇹 Italiano</span><small>IT</small></button>
+              <button type="button" class="lang-opt" data-lang="zh" role="option" aria-selected="false"><span>🇨🇳 中文 (普通话)</span><small>ZH</small></button>
+              <button type="button" class="lang-opt" data-lang="yue" role="option" aria-selected="false"><span>🇭🇰 廣東話 (粵語)</span><small>YUE</small></button>
+            </div>
           </div>
           <button type="button" id="btn-theme" class="btn-theme" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">
             <span id="theme-icon" aria-hidden="true">☀️</span>
@@ -591,7 +615,8 @@
             </div>
             <div class="emblem-unit">
               <div class="emblem-rosa-box">
-                <img src="img/logoCTPMN.png" alt="Logo Oficial Rosa de los Vientos CTPMN" />
+                <img src="img/logoCTPMN.png" alt="Logo Oficial Rosa de los Vientos CTPMN" class="rosa-light" />
+                <img src="img/logoCTPMN-dark.png" alt="Logo Oficial Rosa de los Vientos CTPMN" class="rosa-dark" />
               </div>
               <span data-i18n="lblRosa">Rosa de los Vientos</span>
             </div>
@@ -1085,7 +1110,7 @@
     <div class="container ftr-inner">
       <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
         <img src="img/escudo-oficial-original.png" alt="Escudo Oficial CTP Mercedes Norte" width="38" height="54" style="display:block;" />
-        <img src="img/logoCTPMN.png" alt="Logo Rosa de los Vientos CTPMN" class="ftr-rosa-img" height="42" style="display:block;" />
+        <img src="img/logoCTPMN-dark.png" alt="Logo Rosa de los Vientos CTPMN" height="44" style="display:block;" />
         <div>
           <strong style="color:#FFFFFF;">© Colegio Técnico Profesional Mercedes Norte · Fundado en 2012</strong><br/>
           Ministerio de Educación Pública (MEP) · Gobierno de Costa Rica · Dirección Regional de Enseñanza Heredia · Circuito 02

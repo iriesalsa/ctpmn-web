@@ -27,7 +27,17 @@
     });
   }
 
-  /* 2. Motor Multilingüe Integral (100 % del portal en gramática formal académica: ES / EN / FR / PT) */
+  /* 2. Motor Multilingüe Internacional (8 Idiomas Formales: ES, EN, FR, PT, DE, IT, 中文 Mandarín, 廣東話 Cantonés) */
+  var LANG_LABELS = {
+    es: "Español",
+    en: "English",
+    fr: "Français",
+    pt: "Português",
+    de: "Deutsch",
+    it: "Italiano",
+    zh: "中文 (普通话)",
+    yue: "廣東話"
+  };
   var I18N = {
     es: {
       dre: "Dirección Regional de Enseñanza Heredia · Circuito 02",
@@ -312,6 +322,178 @@
       formSub: "Envie suas solicitações sobre matrículas, especialidades, seção noturna ou secretaria diretamente ao e-mail oficial do MEP.",
       lblName: "Nome completo", lblEmail: "Endereço de e-mail", lblSubject: "Assunto", lblMsg: "Mensagem",
       btnSend: "Enviar consulta ao e-mail oficial do MEP"
+    },
+    de: {
+      dre: "Regionale Bildungsdirektion Heredia · Bezirk 02",
+      brandSub: "Gegründet 2012 · Heredia, Costa Rica",
+      navGaleria: "Campus", navAntecedentes: "Geschichte", navOrg: "Organigramm",
+      navIdentidad: "Identität", navEspecialidades: "Fachrichtungen", navNoticias: "Aktuelles", navUbicacion: "Standort",
+      heroEyebrow: "Öffentliche Technische Bildung · Gegründet 2012 · Heredia",
+      heroTitle: "Technische Exzellenz, Werte und <em>Zukunftsperspektive</em>",
+      heroSlogan: "„Am CTP Mercedes Norte fördern wir hochwertige Bildung für das Zusammenleben, die Arbeit und das Leben.“",
+      heroLead: "Öffentliche technische Oberschule des Ministeriums für Öffentliche Bildung Costa Ricas (Regionale Bildungsdirektion Heredia · Bezirk 02). Wir bilden ethische, zweisprachige und innovative Fachkräfte auf einem modernen Campus mit Laboren, Werkstätten, Sporthalle, Auditorium und Grünflächen aus.",
+      ctaCall: "📞 Schule anrufen", ctaNews: "📢 Aktuelles & Rundschreiben", ctaPhotos: "📸 Campus & Sporthalle", ctaGo: "Öffnen:",
+      heroPhotoCap: "Haupteingang & Campus · CTP Mercedes Norte, Heredia",
+      lblShield: "Offizielles Wappen", lblRosa: "Windrose", lblAniv: "Jubiläum",
+      stat1: "Gegründet am 8. Februar · Heredia", stat2: "Technische Fachrichtungen", stat3: "Werkstätten & Abendschule", stat4: "Barrierefreiheit & Sporthalle",
+      galEyebrow: "Authentische Campusfotografie · Zum Vergrößern klicken",
+      galTitle: "Eingang, Sporthalle, Klassenzimmer und Heredia",
+      galSub: "Eine moderne, funktionale Bildungsanlage für ganzheitliches technisches Lernen: Haupteingang, überdachte Sporthalle mit Tribünen, Auditorium, Fachwerkstätten, Computerlabore, Mensa, Grünflächen und barrierefreie Rampen.",
+      tagGym: "Sporthalle & Tribünen", cardGymT: "Überdachte Mehrzweck-Sporthalle",
+      cardGymP: "Großzügige überdachte Sportanlage mit Tribünen für Sportunterricht, Turniere, Schulgemeinschaft und offizielle Feiern.",
+      tagHeredia: "Heredia · Stadt der Blumen", cardHerediaT: "Kulturerbe Heredias: Mercedes Norte & El Fortín",
+      cardHerediaP: "400 Meter nördlich der katholischen Kirche von Mercedes Norte gelegen, sind wir stolzer Teil des Bildungs- und Kulturerbes von Heredia.",
+      fAll: "Alle (12)", fGym: "Sporthalle & Auditorium", fCampus: "Eingang & Räume", fLabs: "Werkstätten & IT", fGreen: "Grünflächen & Mensa",
+      antEyebrow: "Gegründet am 8. Februar 2012 · Heredia", antTitle: "Institutionelle Geschichte",
+      antSub: "Dokumentierte Chronik unserer Gründung, des Campusbaus und unseres akademischen Wachstums in Mercedes Norte, Heredia.",
+      orgEyebrow: "MEP-Organisationsstruktur · Technische Oberschule", orgTitle: "Institutionelles Organigramm",
+      orgSub: "Formale Struktur des Colegio Técnico Profesional Mercedes Norte innerhalb der Regionalen Bildungsdirektion Heredia (Bezirk 02).",
+      idEyebrow: "Institutionelle Grundsätze", idTitle: "Mission, Vision, Gesamtziel und Werte",
+      idSub: "Pädagogische und ethische Grundlagen gemäß dem Grundlegenden Bildungsgesetz Costa Ricas.",
+      mTag: "Mission", mTitle: "Offizielle Mission",
+      mBody: "Wir sind eine öffentliche Bildungseinrichtung für die Sekundarstufe I und die technische Sekundarstufe II, die durch eine ganzheitliche, kreative und kritische Pädagogik sinnvolles Lernen fördert, um künftige Fachkräfte mit hohen menschlichen Werten, Innovationskraft und Unternehmergeist in einem harmonischen Miteinander auszubilden.",
+      vTag: "Vision", vTitle: "Institutionelle Vision",
+      vBody: "Jungen Menschen der Provinz Heredia eine erstklassige technische und ganzheitliche Ausbildung zu bieten, die ihre berufliche Entfaltung stärkt und Gestalter von Innovation sowie Botschafter einer Kultur des Friedens hervorbringt.",
+      oTag: "Ziel", oTitle: "Gesamtziel",
+      oBody: "Die Ziele des costa-ricanischen Bildungswesens durch eine ganzheitliche Ausbildung zu verwirklichen, die verantwortungsbewusste, innovative und unternehmerische Bürgerinnen und Bürger für den Arbeitsmarkt und ein weiterführendes Studium befähigt.",
+      valTag: "8 Grundpfeiler", valTitle: "Institutionelle Werte", valSub: "Respektvolles Miteinander im Unterricht, in den Werkstätten, im Sport und in der Gemeinschaft:",
+      espEyebrow: "Bildungsangebot · MEP", espTitle: "Technische Fachrichtungen, Werkstätten & Abendschule",
+      espSub: "Sechs technische Fachrichtungen im Tagesbereich, Orientierungswerkstätten und eine technische Abendabteilung.",
+      newsEyebrow: "Offizielle Mitteilungen · MEP", newsTitle: "Aktuelles, Rundschreiben und Schulordnung",
+      newsSub: "Offizielle Mitteilungen zum Schuljahr, Elternrundschreiben, Aufnahmeverfahren für die 7. Klasse und geltende Schulordnung 2026.",
+      locEyebrow: "Direktkontakt & GPS", locTitle: "GPS-Standort, Google Maps & Kontaktformular",
+      locSub: "400 Meter nördlich der katholischen Kirche von Mercedes Norte, Heredia, Costa Rica.",
+      formTitle: "✉️ Kontaktformular", formSub: "Senden Sie Ihre Anfrage zu Einschreibung, Fachrichtungen oder Sekretariat direkt an die offizielle MEP-Adresse.",
+      lblName: "Vollständiger Name", lblEmail: "E-Mail-Adresse", lblSubject: "Betreff", lblMsg: "Nachricht", btnSend: "Anfrage an die offizielle MEP-Adresse senden"
+    },
+    it: {
+      dre: "Direzione Regionale dell'Istruzione Heredia · Circuito 02",
+      brandSub: "Fondato nel 2012 · Heredia, Costa Rica",
+      navGaleria: "Campus", navAntecedentes: "Storia", navOrg: "Organigramma",
+      navIdentidad: "Identità", navEspecialidades: "Specializzazioni", navNoticias: "Notizie e Circolari", navUbicacion: "Posizione",
+      heroEyebrow: "Istruzione Tecnica Pubblica · Fondato nel 2012 · Heredia",
+      heroTitle: "Eccellenza tecnica, valori e <em>vocazione per il futuro</em>",
+      heroSlogan: "«Al CTP Mercedes Norte promuoviamo un'istruzione di qualità per la convivenza, il lavoro e la vita.»",
+      heroLead: "Istituto tecnico pubblico del Ministero della Pubblica Istruzione della Costa Rica (Direzione Regionale dell'Istruzione Heredia · Circuito 02). Formiamo tecnici etici, bilingui e innovativi in un campus moderno dotato di laboratori, officine, palestra coperta, auditorium e aree verdi.",
+      ctaCall: "📞 Chiama l'Istituto", ctaNews: "📢 Notizie e Circolari", ctaPhotos: "📸 Scopri il Campus", ctaGo: "Vai a",
+      heroPhotoCap: "Ingresso e Campus · CTP Mercedes Norte, Heredia",
+      lblShield: "Stemma Ufficiale", lblRosa: "Rosa dei Venti", lblAniv: "Anniversario",
+      stat1: "Fondato l'8 febbraio · Heredia", stat2: "Specializzazioni Tecniche", stat3: "Laboratori e Sezione Serale", stat4: "Rampe, Palestra e Aree Verdi",
+      galEyebrow: "Galleria Fotografica Reale · Clicca per ingrandire",
+      galTitle: "Ingresso, Palestra, Aule e Heredia",
+      galSub: "Un campus moderno e funzionale progettato per la formazione tecnica integrale: ingresso istituzionale, campo coperto con tribune, auditorium per i diplomi, officine, laboratori informatici, mensa e aree verdi.",
+      tagGym: "Palestra e Tribune", cardGymT: "Palestra Polisportiva Coperta",
+      cardGymP: "Ampio impianto coperto con tribune per educazione fisica, tornei scolastici e cerimonie ufficiali durante tutto l'anno.",
+      tagHeredia: "Heredia · Città dei Fiori", cardHerediaT: "Patrimonio di Heredia: Mercedes Norte ed El Fortín",
+      cardHerediaP: "Situati a 400 metri a nord della Chiesa Cattolica di Mercedes Norte, siamo parte viva del patrimonio culturale ed educativo di Heredia.",
+      fAll: "Tutte (12)", fGym: "Palestra e Auditorium", fCampus: "Ingresso e Aule", fLabs: "Officine e Informatica", fGreen: "Aree Verdi e Mensa",
+      antEyebrow: "Fondato l'8 febbraio 2012 · Heredia", antTitle: "Storia Istituzionale",
+      antSub: "Cronaca verificata della nostra fondazione, della costruzione della sede e della crescita accademica a Mercedes Norte, Heredia.",
+      orgEyebrow: "Struttura Organizzativa MEP · Istituto Tecnico", orgTitle: "Organigramma Istituzionale",
+      orgSub: "Struttura formale del Colegio Técnico Profesional Mercedes Norte nella Direzione Regionale dell'Istruzione Heredia (Circuito 02).",
+      idEyebrow: "Principi Istituzionali", idTitle: "Missione, Visione, Obiettivo Generale e Valori",
+      idSub: "Fondamenti pedagogici ed etici sanciti dalla Legge Fondamentale dell'Istruzione della Costa Rica.",
+      mTag: "Missione", mTitle: "Missione Ufficiale",
+      mBody: "Siamo un'istituzione educativa che abbraccia il III Ciclo e l'Istruzione Tecnica Superiore e che, attraverso una pedagogia olistica, creativa e critica, promuove un apprendimento significativo per la formazione integrale di futuri professionisti contraddistinti da valori umani, innovazione e spirito imprenditoriale.",
+      vTag: "Visione", vTitle: "Visione Istituzionale",
+      vBody: "Offrire un servizio educativo di alta qualità ai giovani della provincia di Heredia mediante una formazione integrale che valorizzi la realizzazione vocazionale e promuova innovazione e cultura di pace.",
+      oTag: "Obiettivo", oTitle: "Obiettivo Generale",
+      oBody: "Realizzare le finalità dell'istruzione costaricana formando cittadini preparati sotto il profilo etico, innovativo e imprenditoriale per il mondo del lavoro e gli studi universitari.",
+      valTag: "8 Pilastri Formativi", valTitle: "Valori Istituzionali", valSub: "Convivenza rispettosa nelle aule, nelle officine, in palestra e nella comunità di Heredia:",
+      espEyebrow: "Offerta Formativa · MEP", espTitle: "Specializzazioni Tecniche, Laboratori e Sezione Serale",
+      espSub: "Sei specializzazioni tecniche diurne, laboratori esplorativi e sezione tecnica serale.",
+      newsEyebrow: "Comunicazione Ufficiale · MEP", newsTitle: "Notizie, Circolari e Regolamento Interno",
+      newsSub: "Avvisi ufficiali dell'anno scolastico, circolari per le famiglie, ammissione al 7° anno e regolamento vigente 2026.",
+      locEyebrow: "Contatto Diretto e GPS", locTitle: "Posizione GPS, Google Maps e Modulo di Contatto",
+      locSub: "400 metri a nord della Chiesa Cattolica di Mercedes Norte, Heredia, Costa Rica.",
+      formTitle: "✉️ Modulo di Richiesta", formSub: "Invia le tue domande su ammissioni, specializzazioni o segreteria direttamente all'indirizzo ufficiale MEP.",
+      lblName: "Nome completo", lblEmail: "Indirizzo e-mail", lblSubject: "Oggetto", lblMsg: "Messaggio", btnSend: "Invia richiesta all'e-mail ufficiale MEP"
+    },
+    zh: {
+      dre: "埃雷迪亚省区域教育司 · 第02学区 (MEP)",
+      brandSub: "始建于2012年 · 哥斯达黎加埃雷迪亚",
+      navGaleria: "校园设施", navAntecedentes: "建校历程", navOrg: "组织架构",
+      navIdentidad: "办学理念", navEspecialidades: "技术专业", navNoticias: "新闻与通告", navUbicacion: "位置联系",
+      heroEyebrow: "公立职业技术教育 · 始建于2012年 · 埃雷迪亚",
+      heroTitle: "卓越技术教育、人文品格与<em>未来使命</em>",
+      heroSlogan: "“在梅塞德斯北职业技术学院，我们致力于提供优质教育，以服务和谐共处、职业发展与美好人生。”",
+      heroLead: "哥斯达黎加公共教育部（MEP · 埃雷迪亚省区域教育司第02学区）直属公立职业技术学院。我们在现代化校园内配备专业实验室、实训车间、室内体育馆、礼堂、无障碍通道与生态绿地，培养兼具道德素养、双语能力与创新精神的技术人才。",
+      ctaCall: "📞 致电学校", ctaNews: "📢 新闻与通告", ctaPhotos: "📸 浏览校园与体育馆", ctaGo: "进入",
+      heroPhotoCap: "校园正门与教学区 · 埃雷迪亚梅塞德斯北职业技术学院",
+      lblShield: "官方校徽", lblRosa: "罗盘玫瑰标识", lblAniv: "建校周年",
+      stat1: "2012年2月8日建校 · 埃雷迪亚", stat2: "中级技术专业方向", stat3: "初中探索实训 + 夜间部", stat4: "无障碍通道、体育馆与绿地",
+      galEyebrow: "真实校园影像 · 点击任意照片放大浏览",
+      galTitle: "校门、体育馆、球场、教室与埃雷迪亚风貌",
+      galSub: "功能完善、环境优雅的现代化技术教育校园：主校门、带看台的室内球场、毕业礼堂、专业实训室、计算机实验室、学生餐厅、生态草坪与无障碍坡道。",
+      tagGym: "体育馆与看台", cardGymT: "室内多功能体育馆",
+      cardGymP: "宽敞通风的室内体育场与阶梯看台，全年服务体育教学、校际赛事与官方庆典活动。",
+      tagHeredia: "埃雷迪亚 · 百花之城", cardHerediaT: "埃雷迪亚历史底蕴：梅塞德斯北与埃尔福廷堡垒",
+      cardHerediaP: "学院坐落于梅塞德斯北天主教堂以北400米，深植埃雷迪亚市深厚的文化与教育传统。",
+      fAll: "全部 (12)", fGym: "体育馆与礼堂", fCampus: "校门与教室", fLabs: "实训与计算机", fGreen: "绿地与餐厅",
+      antEyebrow: "始建于2012年2月8日 · 埃雷迪亚", antTitle: "建校历程与历史沿革",
+      antSub: "记录学院自2012年创立、校园建设至成为埃雷迪亚省标杆技术院校的发展历程。",
+      orgEyebrow: "公共教育部 (MEP) 组织架构 · 职业技术学院", orgTitle: "学院组织架构图",
+      orgSub: "梅塞德斯北职业技术学院在埃雷迪亚省区域教育司第02学区框架下的正式管理体系。",
+      idEyebrow: "办学宗旨", idTitle: "使命、愿景、总体目标与核心价值观",
+      idSub: "秉承哥斯达黎加《基础教育法》确立的育人理念与伦理基石。",
+      mTag: "使命", mTitle: "学院使命",
+      mBody: "本校涵盖初中第三周期与职业技术高中阶段，通过全面、创新与批判性教学法促进深度学习，培养在变化社会中兼具高尚品德、创新思维、创业精神与和谐共处能力的未来专业人才。",
+      vTag: "愿景", vTitle: "发展愿景",
+      vBody: "为埃雷迪亚省青年提供高质量的综合教育服务，激发每位学生的职业潜能，培养推动创新与弘扬和平文化的新时代建设者，不断提升社会生活品质。",
+      oTag: "目标", oTitle: "总体目标",
+      oBody: "全面落实哥斯达黎加《基础教育法》的教育宗旨，通过综合培养造就品学兼优、富有创新意识与创业能力，并能胜任职场发展及高等教育深造的优秀公民。",
+      valTag: "八大核心价值", valTitle: "学院核心价值观", valSub: "贯穿课堂教学、实训车间、体育竞赛、企业实习与社区生活：",
+      espEyebrow: "公共教育部认证课程体系", espTitle: "中级技术专业、探索实训与夜间部",
+      espSub: "开设六大日间技术专业、初中探索性实训课程及面向青年与在职人士的夜间技术部。",
+      newsEyebrow: "官方信息公开 · MEP", newsTitle: "校园新闻、官方通告与校规制度",
+      newsSub: "查阅学年官方公告、致家长通告、七年级招生流程及2026年现行校规文件。",
+      locEyebrow: "直接联系与导航", locTitle: "GPS定位、谷歌地图与在线咨询",
+      locSub: "哥斯达黎加埃雷迪亚省梅塞德斯北天主教堂以北400米。",
+      formTitle: "✉️ 学院咨询表单", formSub: "关于招生、专业设置、夜间部或教务办理的咨询，可直接发送至学院MEP官方邮箱。",
+      lblName: "姓名", lblEmail: "电子邮箱", lblSubject: "咨询主题", lblMsg: "留言内容", btnSend: "发送至MEP官方邮箱"
+    },
+    yue: {
+      dre: "埃雷迪亞省區域教育司 · 第02學區 (MEP)",
+      brandSub: "創校於2012年 · 哥斯達黎加埃雷迪亞",
+      navGaleria: "校園設施", navAntecedentes: "建校歷程", navOrg: "組織架構",
+      navIdentidad: "辦學理念", navEspecialidades: "技術專業", navNoticias: "新聞與通告", navUbicacion: "位置聯絡",
+      heroEyebrow: "公立職業技術教育 · 創校於2012年 · 埃雷迪亞",
+      heroTitle: "卓越技術教育、人文品格與<em>未來使命</em>",
+      heroSlogan: "「喺梅塞德斯北職業技術學院，我哋致力提供優質教育，促進和諧共處、事業發展同美好人生。」",
+      heroLead: "哥斯達黎加公共教育部（MEP · 埃雷迪亞省區域教育司第02學區）直屬公立職業技術學院。校園設備完善，設有電腦實驗室、專業實習工場、有蓋體育館、禮堂、無障礙斜道同優美綠化空間，培育品德兼優、雙語並重嘅技術專才。",
+      ctaCall: "📞 致電學校", ctaNews: "📢 新聞與通告", ctaPhotos: "📸 瀏覽校園與體育館", ctaGo: "前往",
+      heroPhotoCap: "校園正門與教學區 · 埃雷迪亞梅塞德斯北職業技術學院",
+      lblShield: "官方校徽", lblRosa: "羅盤玫瑰標誌", lblAniv: "創校週年",
+      stat1: "2012年2月8日創校 · 埃雷迪亞", stat2: "中級技術專業課程", stat3: "初中探索實習 + 夜校部", stat4: "無障礙斜道、體育館同綠地",
+      galEyebrow: "真實校園相片 · 點擊相片放大瀏覽",
+      galTitle: "校門、體育館、球場、課室與埃雷迪亞風貌",
+      galSub: "環境優雅、設施齊全嘅現代技術校園：正門入口、有蓋多用途球場同看台、畢業禮堂、專業實習工場、電腦室、學生飯堂同綠化廣場。",
+      tagGym: "體育館同看台", cardGymT: "有蓋多用途體育館",
+      cardGymP: "寬敞通風嘅有蓋球場連梯級看台，全年適合體育課、校際比賽同官方典禮。",
+      tagHeredia: "埃雷迪亞 · 百花之城", cardHerediaT: "埃雷迪亞文化底蘊：梅塞德斯北與埃爾福廷古堡",
+      cardHerediaP: "學院位於梅塞德斯北天主教堂以北400米，扎根埃雷迪亞悠久嘅歷史同教育傳統。",
+      fAll: "全部 (12)", fGym: "體育館與禮堂", fCampus: "校門與課室", fLabs: "工場與電腦室", fGreen: "綠地與飯堂",
+      antEyebrow: "創校於2012年2月8日 · 埃雷迪亞", antTitle: "建校歷程與歷史背景",
+      antSub: "見證學院由2012年創立至今喺埃雷迪亞穩步發展嘅官方歷史。",
+      orgEyebrow: "公共教育部 (MEP) 組織架構 · 職業技術學院", orgTitle: "學院組織架構圖",
+      orgSub: "梅塞德斯北職業技術學院喺埃雷迪亞省區域教育司第02學區下嘅正式架構。",
+      idEyebrow: "辦學宗旨", idTitle: "使命、願景、總體目標與核心價值",
+      idSub: "遵循哥斯達黎加《基礎教育法》嘅育人方針與品格根基。",
+      mTag: "使命", mTitle: "學院使命",
+      mBody: "本校涵蓋初中第三週期同職業技術高中，透過全面、創意與批判性教學推動深度學習，培育具備優良人文品格、創新思維與創業才能嘅未來專業人才，共創和諧社會。",
+      vTag: "願景", vTitle: "發展願景",
+      vBody: "為埃雷迪亞省年青人提供優質全面教育，發揮每位同學嘅職業潛能，培育推動創新同和平文化嘅優秀公民。",
+      oTag: "目標", oTitle: "總體目標",
+      oBody: "實踐哥斯達黎加《基礎教育法》嘅教育目標，全面培育具備高尚品格、創新能力與實務技能，能勝任職場及升學挑戰嘅人才。",
+      valTag: "八大核心價值", valTitle: "學院核心價值", valSub: "貫穿課堂學習、工場實習、體育活動同社區共融：",
+      espEyebrow: "公共教育部認可課程", espTitle: "中級技術專業、探索實習與夜校部",
+      espSub: "六大日間技術專業、初中探索實習課程以及專為青年同在職人士而設嘅夜間技術部。",
+      newsEyebrow: "官方資訊公開 · MEP", newsTitle: "校園新聞、官方通告與校規",
+      newsSub: "查閱最新學年公告、家長通告、七年級入學程序及2026年校規文件。",
+      locEyebrow: "直接聯絡與導航", locTitle: "GPS位置、Google地圖與查詢表格",
+      locSub: "哥斯達黎加埃雷迪亞省梅塞德斯北天主教堂以北400米。",
+      formTitle: "✉️ 學院查詢表格", formSub: "有關入學、專業課程、夜校部或秘書處事務嘅查詢，可直接寄到MEP官方電郵。",
+      lblName: "姓名", lblEmail: "電郵地址", lblSubject: "查詢主題", lblMsg: "訊息內容", btnSend: "發送至MEP官方電郵"
     }
   };
 
@@ -430,23 +612,32 @@
     "Auxiliares y Secretaría": { en: "Administrative Staff & Secretariat", fr: "Secrétariat et Auxiliaires", pt: "Secretaria e Auxiliares" },
     "Biblioteca (CRA) y Laboratorios": { en: "Library (CRA) & Laboratories", fr: "Bibliothèque (CRA) et Laboratoires", pt: "Biblioteca (CRA) e Laboratórios" },
     "Comedor, Seguridad y Conserjería": { en: "Dining, Security & Facilities", fr: "Réfectoire, Sécurité et Entretien", pt: "Refeitório, Segurança e Zeladoria" },
-    "Honestidad": { en: "Honesty", fr: "Honnêteté", pt: "Honestidade" },
-    "Respeto": { en: "Respect", fr: "Respect", pt: "Respeito" },
-    "Compromiso": { en: "Commitment", fr: "Engagement", pt: "Compromisso" },
-    "Disciplina": { en: "Discipline", fr: "Discipline", pt: "Disciplina" },
-    "Solidaridad": { en: "Solidarity", fr: "Solidarité", pt: "Solidariedade" },
-    "Tolerancia": { en: "Tolerance", fr: "Tolérance", pt: "Tolerância" },
-    "Perseverancia": { en: "Perseverance", fr: "Persévérance", pt: "Perseverança" },
-    "Trabajo en equipo": { en: "Teamwork", fr: "Travail d'équipe", pt: "Trabalho em equipe" },
-    "Cooperativismo Estudiantil": { en: "Student Cooperativism", fr: "Coopérativisme Scolaire", pt: "Cooperativismo Estudantil" },
-    "Conocer Coopeconvivir →": { en: "Explore Coopeconvivir →", fr: "Découvrir Coopeconvivir →", pt: "Conhecer a Coopeconvivir →" },
-    "Ciberseguridad": { en: "Cybersecurity", fr: "Cybersécurité", pt: "Cibersegurança" },
-    "Informática en Desarrollo Web": { en: "Web Development IT", fr: "Informatique en Développement Web", pt: "Informática em Desenvolvimento Web" },
-    "Electrónica Industrial": { en: "Industrial Electronics", fr: "Électronique Industrielle", pt: "Eletrônica Industrial" },
-    "Contabilidad": { en: "Accounting", fr: "Comptabilité", pt: "Contabilidade" },
-    "Administración, Logística y Distribución": { en: "Administration, Logistics & Distribution", fr: "Administration, Logistique et Distribution", pt: "Administração, Logística e Distribuição" },
-    "Ejecutivo para Centros de Servicios": { en: "Executive for Service Centers", fr: "Cadre en Centres de Services", pt: "Executivo para Centros de Serviços" },
-    "Talleres Exploratorios": { en: "Exploratory Workshops", fr: "Ateliers Exploratoires", pt: "Oficinas Exploratórias" },
+    "Honestidad": { en: "Honesty", fr: "Honnêteté", pt: "Honestidade", de: "Ehrlichkeit", it: "Onestà", zh: "诚实", yue: "誠實" },
+    "Respeto": { en: "Respect", fr: "Respect", pt: "Respeito", de: "Respekt", it: "Rispetto", zh: "尊重", yue: "尊重" },
+    "Compromiso": { en: "Commitment", fr: "Engagement", pt: "Compromisso", de: "Engagement", it: "Impegno", zh: "担当", yue: "承擔" },
+    "Disciplina": { en: "Discipline", fr: "Discipline", pt: "Disciplina", de: "Disziplin", it: "Disciplina", zh: "自律", yue: "紀律" },
+    "Solidaridad": { en: "Solidarity", fr: "Solidarité", pt: "Solidariedade", de: "Solidarität", it: "Solidarietà", zh: "团结", yue: "團結" },
+    "Tolerancia": { en: "Tolerance", fr: "Tolérance", pt: "Tolerância", de: "Toleranz", it: "Tolleranza", zh: "包容", yue: "包容" },
+    "Perseverancia": { en: "Perseverance", fr: "Persévérance", pt: "Perseverança", de: "Ausdauer", it: "Perseveranza", zh: "毅力", yue: "毅力" },
+    "Trabajo en equipo": { en: "Teamwork", fr: "Travail d'équipe", pt: "Trabalho em equipe", de: "Teamarbeit", it: "Lavoro di squadra", zh: "团队协作", yue: "團隊合作" },
+    "Cooperativismo Estudiantil": { en: "Student Cooperativism", fr: "Coopérativisme Scolaire", pt: "Cooperativismo Estudantil", de: "Schülergenossenschaft", it: "Cooperativismo Scolastico", zh: "学生合作社", yue: "學生合作社" },
+    "Conocer Coopeconvivir →": { en: "Explore Coopeconvivir →", fr: "Découvrir Coopeconvivir →", pt: "Conhecer a Coopeconvivir →", de: "Coopeconvivir entdecken →", it: "Scopri Coopeconvivir →", zh: "了解学生合作社 →", yue: "了解學生合作社 →" },
+    "Ciberseguridad": { en: "Cybersecurity", fr: "Cybersécurité", pt: "Cibersegurança", de: "Cybersicherheit", it: "Sicurezza Informatica", zh: "网络安全", yue: "網絡安全" },
+    "Informática en Desarrollo Web": { en: "Web Development IT", fr: "Informatique en Développement Web", pt: "Informática em Desenvolvimento Web", de: "Informatik & Webentwicklung", it: "Informatica e Sviluppo Web", zh: "网络开发与信息技术", yue: "網頁開發與資訊科技" },
+    "Electrónica Industrial": { en: "Industrial Electronics", fr: "Électronique Industrielle", pt: "Eletrônica Industrial", de: "Industrieelektronik", it: "Elettronica Industriale", zh: "工业电子技术", yue: "工業電子技術" },
+    "Contabilidad": { en: "Accounting", fr: "Comptabilité", pt: "Contabilidade", de: "Rechnungswesen", it: "Contabilità", zh: "会计学", yue: "會計學" },
+    "Administración, Logística y Distribución": { en: "Administration, Logistics & Distribution", fr: "Administration, Logistique et Distribution", pt: "Administração, Logística e Distribuição", de: "Verwaltung, Logistik & Distribution", it: "Amministrazione, Logistica e Distribuzione", zh: "行政、物流与配送管理", yue: "行政、物流與配送管理" },
+    "Ejecutivo para Centros de Servicios": { en: "Executive for Service Centers", fr: "Cadre en Centres de Services", pt: "Executivo para Centros de Serviços", de: "Fachkraft für Servicezentren", it: "Esperto per Centri Servizi", zh: "服务中心行政与客户服务", yue: "服務中心行政與客戶服務" },
+    "Talleres Exploratorios": { en: "Exploratory Workshops", fr: "Ateliers Exploratoires", pt: "Oficinas Exploratórias", de: "Orientierungswerkstätten", it: "Laboratori Esplorativi", zh: "探索性技术实训", yue: "探索性技術實習" },
+    "Sección Técnica Nocturna": { en: "Evening Technical Section", fr: "Section Technique Nocturne", pt: "Seção Técnica Noturna", de: "Technische Abendschule", it: "Sezione Tecnica Serale", zh: "夜间技术部", yue: "夜間技術部" },
+    "Ministerio de Educación Pública (MEP)": { en: "Ministry of Public Education (MEP)", fr: "Ministère de l'Éducation Publique (MEP)", pt: "Ministério da Educação Pública (MEP)", de: "Ministerium für Öffentliche Bildung (MEP)", it: "Ministero della Pubblica Istruzione (MEP)", zh: "哥斯达黎加公共教育部 (MEP)", yue: "哥斯達黎加公共教育部 (MEP)" },
+    "Dirección Institucional": { en: "School Principal's Office", fr: "Direction de l'Établissement", pt: "Direção Institucional", de: "Schulleitung", it: "Direzione Scolastica", zh: "校长室与行政领导", yue: "校長室與行政領導" },
+    "Junta Administrativa": { en: "Administrative Board", fr: "Conseil d'Administration", pt: "Junta Administrativa", de: "Verwaltungsrat", it: "Consiglio Amministrativo", zh: "行政管理委员会", yue: "行政管理委員會" },
+    "Consejo de Profesores": { en: "Faculty Council", fr: "Conseil des Professeurs", pt: "Conselho de Professores", de: "Lehrerkonferenz", it: "Collegio dei Docenti", zh: "教师委员会", yue: "教師委員會" },
+    "Coordinación Técnica": { en: "Technical Coordination", fr: "Coordination Technique", pt: "Coordenação Técnica", de: "Technische Koordination", it: "Coordinamento Tecnico", zh: "技术教学协调处", yue: "技術教學協調處" },
+    "Coordinación con la Empresa": { en: "Industry Liaison Office", fr: "Coordination avec les Entreprises", pt: "Coordenação com Empresas", de: "Unternehmenskooperation", it: "Rapporti con le Imprese", zh: "校企合作协调处", yue: "校企合作協調處" },
+    "Coordinación Académica": { en: "Academic Coordination", fr: "Coordination Académique", pt: "Coordenação Acadêmica", de: "Akademische Koordination", it: "Coordinamento Accademico", zh: "学术教学协调处", yue: "學術教學協調處" },
+    "Departamento de Orientación": { en: "Guidance & Counseling Department", fr: "Département d'Orientation", pt: "Departamento de Orientação", de: "Studien- und Berufsberatung", it: "Dipartimento di Orientamento", zh: "学生指导与职业规划部", yue: "學生輔導與生涯規劃部" },
     "Avisos y Noticias Oficiales": { en: "Official News & Notices", fr: "Actualités et Avis Officiels", pt: "Avisos e Notícias Oficiais" },
     "Circulares Oficiales": { en: "Official Circulars", fr: "Circulaires Officielles", pt: "Circulares Oficiais" },
     "Normativa Interna 2026 (PDF)": { en: "Internal Regulations 2026 (PDF)", fr: "Règlement Intérieur 2026 (PDF)", pt: "Normativa Interna 2026 (PDF)" },
@@ -480,10 +671,20 @@
     }
   });
 
-  var langBtns = document.querySelectorAll(".lang-btn");
+  var langTrigger = document.getElementById("lang-trigger");
+  var langDropdown = document.getElementById("lang-dropdown");
+  var langLabel = document.getElementById("lang-current-label");
+  var langOpts = document.querySelectorAll(".lang-opt");
+
+  function closeLangMenu() {
+    if (langDropdown) langDropdown.classList.remove("open");
+    if (langTrigger) langTrigger.setAttribute("aria-expanded", "false");
+  }
+
   function applyLang(code) {
     var dict = I18N[code] || I18N.es;
     document.documentElement.lang = code === "es" ? "es-CR" : code;
+    if (langLabel) langLabel.textContent = LANG_LABELS[code] || "Español";
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var k = el.getAttribute("data-i18n");
       if (dict[k] !== undefined) {
@@ -496,23 +697,41 @@
         item.el.textContent = item.es;
       } else if (FULL_TEXT_DICT[item.es] && FULL_TEXT_DICT[item.es][code]) {
         item.el.textContent = FULL_TEXT_DICT[item.es][code];
+      } else if (FULL_TEXT_DICT[item.es] && FULL_TEXT_DICT[item.es].en && (code === "de" || code === "it" || code === "zh" || code === "yue")) {
+        item.el.textContent = FULL_TEXT_DICT[item.es].en;
       }
     });
-    langBtns.forEach(function (b) {
+    langOpts.forEach(function (b) {
       var active = b.getAttribute("data-lang") === code;
       b.classList.toggle("active", active);
-      b.setAttribute("aria-pressed", active ? "true" : "false");
+      b.setAttribute("aria-selected", active ? "true" : "false");
     });
   }
 
   var savedLang = "es";
-  try { savedLang = localStorage.getItem("ctpmn_lang_v2") || "es"; } catch (_e) {}
+  try { savedLang = localStorage.getItem("ctpmn_lang_v3") || "es"; } catch (_e) {}
   applyLang(I18N[savedLang] ? savedLang : "es");
-  langBtns.forEach(function (b) {
+
+  if (langTrigger && langDropdown) {
+    langTrigger.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      var isOpen = langDropdown.classList.toggle("open");
+      langTrigger.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+    document.addEventListener("click", function (ev) {
+      if (!langDropdown.contains(ev.target) && ev.target !== langTrigger) closeLangMenu();
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") closeLangMenu();
+    });
+  }
+
+  langOpts.forEach(function (b) {
     b.addEventListener("click", function () {
       var code = b.getAttribute("data-lang") || "es";
       applyLang(code);
-      try { localStorage.setItem("ctpmn_lang_v2", code); } catch (_e) {}
+      try { localStorage.setItem("ctpmn_lang_v3", code); } catch (_e) {}
+      closeLangMenu();
     });
   });
 
