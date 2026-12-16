@@ -138,6 +138,7 @@
       cardGymP: "Amplia cancha techada con graderías para educación física, torneos deportivos, convivencia estudiantil y ceremonias bajo techo todo el año.",
       tagHeredia: "Heredia · Ciudad de las Flores", cardHerediaT: "Orgullo Herediano: Mercedes Norte y El Fortín",
       cardHerediaP: "A 400 metros norte de la Iglesia Católica y el parque de Mercedes Norte, formamos parte viva del patrimonio cultural y educativo del Cantón Central de Heredia.",
+      cardHerediaTrad: "🎭 Tradición y Próceres Heredianos: Tierra de los expresidentes Alfredo González Flores y Cleto González Víquez, cuna de mascaradas tradicionales (Barva y Heredia) y música festiva de cimarrona.",
       fAll: "Todas (13)", fGym: "Gimnasio y Auditorio", fCampus: "Entrada, Campus y Aulas", fLabs: "Talleres y Cómputo", fGreen: "Zonas Verdes y Comedor",
       antEyebrow: "Fundado el 8 de febrero de 2012 · Heredia", antTitle: "Antecedentes Institucionales",
       antSub: "Historia verificada de nuestro nacimiento, consolidación arquitectónica y crecimiento académico en Mercedes Norte, Heredia.",
@@ -234,6 +235,7 @@
       cardGymP: "A spacious covered sports court with tiered bleachers dedicated to physical education, athletic tournaments, student life, and year-round ceremonies.",
       tagHeredia: "Heredia · City of Flowers", cardHerediaT: "Heredia Heritage: Mercedes Norte and El Fortín",
       cardHerediaP: "Located 400 meters north of the Catholic Church and park of Mercedes Norte, we are a living part of the cultural and educational heritage of Heredia.",
+      cardHerediaTrad: "🎭 Heredia Heritage & Former Presidents: Birthplace of Costa Rican Presidents Alfredo González Flores and Cleto González Víquez, cradle of traditional masquerades (Barva and Heredia) and festive cimarrona bands.",
       fAll: "All (13)", fGym: "Gymnasium & Auditorium", fCampus: "Entrance, Campus & Classrooms", fLabs: "Workshops & Computing", fGreen: "Green Spaces & Dining",
       antEyebrow: "Founded February 8, 2012 · Heredia", antTitle: "Institutional Background",
       antSub: "A verified chronicle of our founding, architectural consolidation, and academic growth in Mercedes Norte, Heredia.",
@@ -330,6 +332,7 @@
       cardGymP: "Vaste terrain couvert muni de gradins destiné à l'éducation physique, aux tournois scolaires et aux cérémonies officielles.",
       tagHeredia: "Heredia · Ville des Fleurs", cardHerediaT: "Patrimoine d'Heredia : Mercedes Norte et El Fortín",
       cardHerediaP: "Situé à 400 mètres au nord de l'église catholique et du parc de Mercedes Norte, notre établissement s'inscrit dans le patrimoine éducatif d'Heredia.",
+      cardHerediaTrad: "🎭 Traditions et Figures d'Heredia : Terre des anciens présidents Alfredo González Flores et Cleto González Víquez, berceau des mascarades traditionnelles (Barva et Heredia) et de la musique festive de cimarrona.",
       fAll: "Toutes (13)", fGym: "Gymnase et Auditorium", fCampus: "Entrée, Campus et Salles", fLabs: "Ateliers et Informatique", fGreen: "Espaces Verts et Réfectoire",
       antEyebrow: "Fondé le 8 février 2012 · Heredia", antTitle: "Antécédents Institutionnels",
       antSub: "Chronique vérifiée de notre fondation, de l'édification de notre campus et de notre essor académique à Mercedes Norte, Heredia.",
@@ -426,6 +429,7 @@
       cardGymP: "Ampla quadra coberta com arquibancadas dedicada à educação física, a torneios estudantis e a solenidades.",
       tagHeredia: "Heredia · Cidade das Flores", cardHerediaT: "Orgulho Herediano: Mercedes Norte e El Fortín",
       cardHerediaP: "A 400 metros ao norte da Igreja Católica de Mercedes Norte, integramos o patrimônio cultural e educacional de Heredia.",
+      cardHerediaTrad: "🎭 Tradição e Líderes de Heredia: Terra dos ex-presidentes Alfredo González Flores e Cleto González Víquez, berço das tradicionais mascaradas (Barva e Heredia) e da música festiva de cimarrona.",
       fAll: "Todas (13)", fGym: "Ginásio e Auditório", fCampus: "Entrada, Campus e Salas", fLabs: "Oficinas e Informática", fGreen: "Áreas Verdes e Refeitório",
       antEyebrow: "Fundado em 8 de fevereiro de 2012 · Heredia", antTitle: "Antecedentes Institucionais",
       antSub: "Registro oficial da nossa fundação, consolidação estrutural e crescimento acadêmico em Mercedes Norte, Heredia.",
@@ -522,6 +526,7 @@
       cardGymP: "Großzügige überdachte Sportanlage mit Tribünen für Sportunterricht, Turniere und offizielle Feiern.",
       tagHeredia: "Heredia · Stadt der Blumen", cardHerediaT: "Kulturerbe Heredias: Mercedes Norte & El Fortín",
       cardHerediaP: "400 Meter nördlich der katholischen Kirche von Mercedes Norte gelegen, Teil des Bildungs- und Kulturerbes Heredias.",
+      cardHerediaTrad: "🎭 Tradition & Persönlichkeiten Heredias: Heimat der früheren Präsidenten Alfredo González Flores und Cleto González Víquez sowie Wiege traditioneller Maskeraden (Barva und Heredia) und festlicher Cimarrona-Musik.",
       fAll: "Alle (13)", fGym: "Sporthalle & Auditorium", fCampus: "Eingang & Räume", fLabs: "Werkstätten & IT", fGreen: "Grünflächen & Mensa",
       antEyebrow: "Gegründet am 8. Februar 2012 · Heredia", antTitle: "Institutionelle Geschichte",
       antSub: "Dokumentierte Chronik unserer Gründung, des Campusbaus und unseres akademischen Wachstums in Heredia.",
@@ -617,6 +622,7 @@
       cardGymP: "Ampio impianto coperto con tribune per educazione fisica, tornei scolastici e cerimonie ufficiali.",
       tagHeredia: "Heredia · Città dei Fiori", cardHerediaT: "Patrimonio di Heredia: Mercedes Norte ed El Fortín",
       cardHerediaP: "Situati a 400 metri a nord della Chiesa Cattolica di Mercedes Norte, parte viva del patrimonio di Heredia.",
+      cardHerediaTrad: "🎭 Tradizione e Presidenti di Heredia: Terra degli ex presidenti Alfredo González Flores e Cleto González Víquez, culla delle mascherate tradizionali (Barva e Heredia) e della musica festiva di cimarrona.",
       fAll: "Tutte (13)", fGym: "Palestra e Auditorium", fCampus: "Ingresso e Aule", fLabs: "Officine e Informatica", fGreen: "Aree Verdi e Mensa",
       antEyebrow: "Fondato l'8 febbraio 2012 · Heredia", antTitle: "Storia Istituzionale",
       antSub: "Cronaca verificata della nostra fondazione e della crescita accademica a Mercedes Norte, Heredia.",
@@ -712,6 +718,7 @@
       cardGymP: "宽敞通风的室内体育场与阶梯看台，全年服务体育教学与官方庆典。",
       tagHeredia: "埃雷迪亚 · 百花之城", cardHerediaT: "埃雷迪亚历史底蕴：梅塞德斯北与埃尔福廷堡垒",
       cardHerediaP: "学院坐落于梅塞德斯北天主教堂以北400米，深植埃雷迪亚深厚的教育传统。",
+      cardHerediaTrad: "🎭 埃雷迪亚历史人物与民俗：哥斯达黎加前总统阿尔弗雷多·冈萨雷斯·弗洛雷斯与克莱托·冈萨雷斯·比克斯的故乡，也是巴尔瓦和埃雷迪亚传统假面巡游及铜管节庆音乐的摇篮。",
       fAll: "全部 (13)", fGym: "体育馆与礼堂", fCampus: "校门与教室", fLabs: "实训与计算机", fGreen: "绿地与餐厅",
       antEyebrow: "始建于2012年2月8日 · 埃雷迪亚", antTitle: "建校历程与历史沿革",
       antSub: "记录学院自2012年创立至今的发展历程。",
@@ -807,6 +814,7 @@
       cardGymP: "寬敞通風嘅有蓋球場連梯級看台，全年適合體育課同官方典禮。",
       tagHeredia: "埃雷迪亞 · 百花之城", cardHerediaT: "埃雷迪亞文化底蘊：梅塞德斯北與埃爾福廷古堡",
       cardHerediaP: "學院位於梅塞德斯北天主教堂以北400米，扎根埃雷迪亞教育傳統。",
+      cardHerediaTrad: "🎭 埃雷迪亞先賢與民俗文化：前總統阿爾弗雷多·岡薩雷斯·弗洛雷斯與克萊托·岡薩雷斯·比克斯故鄉，亦為傳統假面巡遊（巴爾瓦與埃雷迪亞）及節慶銅管樂搖籃。",
       fAll: "全部 (13)", fGym: "體育館與禮堂", fCampus: "校門與課室", fLabs: "工場與電腦室", fGreen: "綠地與飯堂",
       antEyebrow: "創校於2012年2月8日 · 埃雷迪亞", antTitle: "建校歷程與歷史背景",
       antSub: "見證學院由2012年創立至今穩步發展嘅官方歷史。",
@@ -1379,9 +1387,17 @@
     });
   }
 
-  var savedLang = "es";
-  try { savedLang = localStorage.getItem("ctpmn_lang_v3") || "es"; } catch (_e) {}
-  applyLang(I18N[savedLang] ? savedLang : "es");
+  function detectarIdiomaNavegador() {
+    var nav = String((navigator.languages && navigator.languages[0]) || navigator.language || "es").toLowerCase();
+    if (/^(zh-hk|zh-tw|zh-mo|yue)/.test(nav)) return "yue";
+    if (nav.indexOf("zh") === 0) return "zh";
+    var base = nav.split("-")[0];
+    return I18N[base] ? base : "es";
+  }
+  var savedLang = "";
+  try { savedLang = localStorage.getItem("ctpmn_lang_v3") || ""; } catch (_e) {}
+  var initialLang = (savedLang && I18N[savedLang]) ? savedLang : detectarIdiomaNavegador();
+  applyLang(initialLang);
 
   if (langTrigger && langDropdown) {
     langTrigger.addEventListener("click", function (ev) {
