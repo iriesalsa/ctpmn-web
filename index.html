@@ -635,9 +635,16 @@
       .btn { min-height: 44px; }
       footer { padding-bottom: calc(38px + env(safe-area-inset-bottom)); }
     }
+    .skip-link { position: fixed; top: -120px; left: 12px; z-index: 9999; background: #0f172a; color: #ffffff; border: 2px solid #e11d48; border-radius: 10px; padding: 10px 14px; font-weight: 800; font-size: 13px; text-decoration: none; }
+    .skip-link:focus { top: 12px; }
+    :focus-visible { outline: 3px solid #e11d48; outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    }
   </style>
 </head>
 <body class="theme-dark">
+  <a class="skip-link" href="#ctpmn-main">Saltar al contenido principal</a>
   <!-- 1. Encabezado Oficial Centrado: Ministerio de Educación Pública | Gobierno de Costa Rica -->
   <div class="gov-bar">
     <div class="container gov-inner">
@@ -773,7 +780,7 @@
     </div>
   </section>
 
-  <main class="container">
+  <main id="ctpmn-main" class="container">
     <!-- 4. Galería Real del Campus, Entrada, Gimnasio, Cancha, Aulas y Heredia -->
     <section id="galeria" class="sec tab-view" data-view="galeria">
       <div class="sec-head">
@@ -801,7 +808,7 @@
             <span class="tag" data-i18n="tagHeredia">Heredia · Ciudad de las Flores</span>
             <h3 data-i18n="cardHerediaT">Orgullo Herediano: Mercedes Norte y El Fortín</h3>
             <p data-i18n="cardHerediaP">A 400 metros norte de la Iglesia Católica y el parque de Mercedes Norte, formamos parte viva del patrimonio cultural y educativo del Cantón Central de Heredia.</p>
-            <p style="margin-top:8px;font-size:12.8px;line-height:1.5;opacity:0.9;"><strong>🎭 Tradición y Próceres Heredianos:</strong> Tierra de los expresidentes <strong>Alfredo González Flores</strong> y <strong>Cleto González Víquez</strong>, cuna de <strong>mascaradas tradicionales</strong> (Barva y Heredia) y música festiva de <strong>cimarrona</strong>.</p>
+            <p data-i18n="cardHerediaTrad" style="margin-top:8px;font-size:12.8px;line-height:1.5;opacity:0.9;">🎭 Tradición y Próceres Heredianos: Tierra de los expresidentes Alfredo González Flores y Cleto González Víquez, cuna de mascaradas tradicionales (Barva y Heredia) y música festiva de cimarrona.</p>
           </div>
         </article>
       </div>
