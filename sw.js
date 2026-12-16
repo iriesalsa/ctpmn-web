@@ -2,7 +2,7 @@
    Colegio Técnico Profesional Mercedes Norte — PWA Offline-First Engine
    Anillo 9: Cache-First + Stale-While-Revalidate · Same-Origin GET Only
    ========================================================================== */
-const CACHE_NAME = "ctpmn-pwa-v21";
+const CACHE_NAME = "ctpmn-pwa-v22";
 const CORE_ASSETS = [
   "/",
   "/index.html",
