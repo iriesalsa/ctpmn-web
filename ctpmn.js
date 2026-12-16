@@ -33,6 +33,7 @@
   var navLinks = document.querySelectorAll("nav.nav-links a[data-tab]");
 
   function activateTab(tabId, updateHash) {
+    if (typeof closeLangMenu === "function") closeLangMenu();
     var target = TAB_ORDER.indexOf(tabId) !== -1 ? tabId : "inicio";
     views.forEach(function (v) {
       v.classList.toggle("active-view", v.getAttribute("data-view") === target);
