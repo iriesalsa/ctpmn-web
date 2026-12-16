@@ -165,7 +165,7 @@
       btnSend: "Enviar consulta al correo oficial MEP",
       ftrOrg: "© Colegio Técnico Profesional Mercedes Norte · Fundado en 2012",
       ftrMep: "Ministerio de Educación Pública (MEP) · Gobierno de Costa Rica · Dirección Regional de Enseñanza Heredia · Circuito 02",
-      footerCredits: "Acerca de este portal: Diseño y desarrollo institucional realizado por el docente Lic. Max Salazar Sánchez (BDS <devs>)."
+      footerCredits: "Acerca de este portal: Diseño y desarrollo institucional realizado por el docente e informático Max Salazar Sánchez (BDS <devs>)."
     },
     en: {
       dre: "Regional Directorate of Education Heredia · Circuit 02",
@@ -261,7 +261,7 @@
       btnSend: "Send inquiry to official MEP email",
       ftrOrg: "© Colegio Técnico Profesional Mercedes Norte · Founded in 2012",
       ftrMep: "Ministry of Public Education (MEP) · Government of Costa Rica · Regional Directorate of Education Heredia · Circuit 02",
-      footerCredits: "About this portal: Institutional web design and development by faculty member Lic. Max Salazar Sánchez (BDS <devs>)."
+      footerCredits: "About this portal: Institutional web design and development by educator and IT specialist Max Salazar Sánchez (BDS <devs>)."
     },
     fr: {
       dre: "Direction Régionale d'Enseignement Heredia · Circuit 02",
@@ -357,7 +357,7 @@
       btnSend: "Envoyer au courriel officiel du MEP",
       ftrOrg: "© Colegio Técnico Profesional Mercedes Norte · Fondé en 2012",
       ftrMep: "Ministère de l'Éducation Publique (MEP) · Gouvernement du Costa Rica · Direction Régionale d'Enseignement Heredia · Circuit 02",
-      footerCredits: "À propos de ce portail : Conception et développement institutionnels réalisés par l'enseignant Lic. Max Salazar Sánchez (BDS <devs>)."
+      footerCredits: "À propos de ce portail : Conception et développement institutionnels réalisés par l'enseignant et informaticien Max Salazar Sánchez (BDS <devs>)."
     },
     pt: {
       dre: "Direção Regional de Ensino Heredia · Circuito 02",
@@ -453,7 +453,7 @@
       btnSend: "Enviar consulta ao e-mail oficial do MEP",
       ftrOrg: "© Colegio Técnico Profesional Mercedes Norte · Fundado em 2012",
       ftrMep: "Ministério da Educação Pública (MEP) · Governo da Costa Rica · Direção Regional de Ensino Heredia · Circuito 02",
-      footerCredits: "Sobre este portal: Design e desenvolvimento institucional realizados pelo docente Lic. Max Salazar Sánchez (BDS <devs>)."
+      footerCredits: "Sobre este portal: Design e desenvolvimento institucional realizados pelo docente e informático Max Salazar Sánchez (BDS <devs>)."
     },
     de: {
       dre: "Regionale Bildungsdirektion Heredia · Bezirk 02",
@@ -548,7 +548,7 @@
       btnSend: "Anfrage an die offizielle MEP-Adresse senden",
       ftrOrg: "© Colegio Técnico Profesional Mercedes Norte · Gegründet 2012",
       ftrMep: "Ministerium für Öffentliche Bildung (MEP) · Regierung Costa Ricas · Regionale Bildungsdirektion Heredia · Bezirk 02",
-      footerCredits: "Über dieses Portal: Institutionelles Webdesign und Entwicklung durch den Dozenten Lic. Max Salazar Sánchez (BDS <devs>)."
+      footerCredits: "Über dieses Portal: Institutionelles Webdesign und Entwicklung durch den Dozenten und Informatiker Max Salazar Sánchez (BDS <devs>)."
     },
     it: {
       dre: "Direzione Regionale dell'Istruzione Heredia · Circuito 02",
@@ -643,7 +643,7 @@
       btnSend: "Invia richiesta all'e-mail ufficiale MEP",
       ftrOrg: "© Colegio Técnico Profesional Mercedes Norte · Fondato nel 2012",
       ftrMep: "Ministero della Pubblica Istruzione (MEP) · Governo della Costa Rica · Direzione Regionale dell'Istruzione Heredia · Circuito 02",
-      footerCredits: "Informazioni sul portale: Progettazione e sviluppo istituzionale a cura del docente Lic. Max Salazar Sánchez (BDS <devs>)."
+      footerCredits: "Informazioni sul portale: Progettazione e sviluppo istituzionale a cura del docente e informatico Max Salazar Sánchez (BDS <devs>)."
     },
     zh: {
       dre: "埃雷迪亚省区域教育司 · 第02学区 (MEP)",
@@ -738,7 +738,7 @@
       btnSend: "发送至MEP官方邮箱",
       ftrOrg: "© 梅塞德斯北职业技术学院 · 始建于2012年",
       ftrMep: "哥斯达黎加公共教育部 (MEP) · 哥斯达黎加政府 · 埃雷迪亚省区域教育司 · 第02学区",
-      footerCredits: "关于本网站：由教师 Lic. Max Salazar Sánchez (BDS <devs>) 负责官方设计与开发。"
+      footerCredits: "关于本网站：由教师兼计算机专家 Max Salazar Sánchez (BDS <devs>) 负责官方设计与开发。"
     },
     yue: {
       dre: "埃雷迪亞省區域教育司 · 第02學區 (MEP)",
@@ -833,7 +833,7 @@
       btnSend: "發送至MEP官方電郵",
       ftrOrg: "© 梅塞德斯北職業技術學院 · 創校於2012年",
       ftrMep: "哥斯達黎加公共教育部 (MEP) · 哥斯達黎加政府 · 埃雷迪亞省區域教育司 · 第02學區",
-      footerCredits: "關於本網站：由教師 Lic. Max Salazar Sánchez (BDS <devs>) 負責官方設計與開發。"
+      footerCredits: "關於本網站：由教師兼資訊專家 Max Salazar Sánchez (BDS <devs>) 負責官方設計與開發。"
     }
   };
 
