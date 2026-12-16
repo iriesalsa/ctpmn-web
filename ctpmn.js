@@ -1130,16 +1130,16 @@
       zh: "网站与Web应用的现代化架构设计、无障碍编程与专业运维。",
       yue: "現代化網站同網絡應用程式設計、無障礙編程及專業維護。"
     },
-    "Área Eléctrica": { en: "Electrical Engineering Field", fr: "Domaine Électrique", pt: "Área Elétrica", de: "Bereich Elektrotechnik", it: "Settore Elettrico", zh: "电气工程领域", yue: "電氣工程領域" },
-    "Electrotecnia": { en: "Electrotechnology", fr: "Électrotechnique", pt: "Eletrotécnica", de: "Elektrotechnik", it: "Elettrotecnica", zh: "电工技术", yue: "電工技術" },
-    "Instalaciones eléctricas residenciales e industriales, tableros de potencia, motores trifásicos y sistemas de protección (distinta de Electrónica Industrial).": {
-      en: "Residential and industrial electrical installations, power distribution panels, three-phase motors, and protection systems (distinct from Industrial Electronics).",
-      fr: "Installations électriques résidentielles et industrielles, tableaux de puissance, moteurs triphasés et systèmes de protection (distincte de l'Électronique Industrielle).",
-      pt: "Instalações elétricas residenciais e industriais, quadros de potência, motores trifásicos e sistemas de proteção (distinta de Eletrônica Industrial).",
-      de: "Wohnungs- und Industrie-Elektroinstallationen, Leistungsschaltanlagen, Drehstrommotoren und Schutztechnik (eigenständig neben Industrieelektronik).",
-      it: "Impianti elettrici civili e industriali, quadri di potenza, motori trifase e sistemi di protezione (distinta da Elettronica Industriale).",
-      zh: "涵盖住宅与工业电气安装、动力配电柜、三相电机及电气保护系统（独立于工业电子专业）。",
-      yue: "涵蓋住宅同工業電氣安裝、動力配電櫃、三相摩打及電力保護系統（獨立於工業電子專業）。"
+    "Área Electromecánica": { en: "Electromechanical Field", fr: "Domaine Électromécanique", pt: "Área Eletromecânica", de: "Bereich Elektromechanik", it: "Settore Elettromeccanico", zh: "机电工程领域", yue: "機電工程領域" },
+    "Electromecánica": { en: "Electromechanics", fr: "Électromécanique", pt: "Eletromecânica", de: "Elektromechanik", it: "Elettromeccanica", zh: "机电一体化", yue: "機電工程" },
+    "Instalaciones eléctricas, sistemas mecánicos, motores industriales, automatización electromecánica y mantenimiento de equipos productivos.": {
+      en: "Electrical installations, mechanical systems, industrial motors, electromechanical automation, and maintenance of productive equipment.",
+      fr: "Installations électriques, systèmes mécaniques, moteurs industriels, automatisation électromécanique et maintenance d'équipements productifs.",
+      pt: "Instalações elétricas, sistemas mecânicos, motores industriais, automação eletromecânica e manutenção de equipamentos produtivos.",
+      de: "Elektroinstallationen, mechanische Systeme, Industriemotoren, elektromechanische Automatisierung und Instandhaltung von Produktionsanlagen.",
+      it: "Impianti elettrici, sistemi meccanici, motori industriali, automazione elettromeccanica e manutenzione di impianti produttivi.",
+      zh: "涵盖电气安装、机械系统、工业电机、机电自动化及生产设备维护。",
+      yue: "涵蓋電氣安裝、機械系統、工業摩打、機電自動化同生產設備維護。"
     },
     "Área Industrial": { en: "Industrial Field", fr: "Secteur Industriel", pt: "Área Industrial", de: "Industriebereich", it: "Settore Industriale", zh: "工业工程", yue: "工業領域" },
     "Electrónica Industrial": { en: "Industrial Electronics", fr: "Électronique Industrielle", pt: "Eletrônica Industrial", de: "Industrieelektronik", it: "Elettronica Industriale", zh: "工业电子技术", yue: "工業電子技術" },
